@@ -73,7 +73,7 @@ FILMS = [
         "id": "marencos",
         "title": "The Story of the Marencos",
         "file": "The-Story-of-the-Marencos",
-        "duration": "17:54",
+        "duration": "18:35",
         "blurb": "The fuller story of the Marenco, Bernis, Casaucau, Hourcade and Lassallette lines: Buzy, in Béarn, "
                  "in the Pyrenees, an Italian name on a French village, the crossing to California, San Francisco and Mountain View.",
         "lines": ("Marenco and Bernis", "Casaucau and Hourcade"),
