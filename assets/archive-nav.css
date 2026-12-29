@@ -1,0 +1,26 @@
+#tabs{border-top:1px solid var(--border);display:flex;align-items:center;flex-wrap:wrap;padding:5px 16px;gap:4px;background:#f6f3eb}
+#tabs details{position:relative}
+/* Home tab: plain like the menus, solid pill on the page it points to */
+#tabs a.home{border-radius:8px}
+#tabs a.home:hover{background:#e9eff4;color:#22394e}
+#tabs a.home.current,#tabs a.home.current:hover{background:#2e4a6b;color:#fff;font-weight:600}
+#tabs summary,#tabs select,#tabs button,#tabs a{cursor:pointer;font:500 14px var(--sans);padding:10px;color:#4c453e;border:none;background:none;text-decoration:none;white-space:nowrap}
+#tabs summary{list-style:none;border-bottom:3px solid transparent}
+#tabs summary::-webkit-details-marker{display:none}
+#tabs summary:after{content:' ▾';font-size:11px;color:#80786e}
+#tabs .current summary,#tabs summary:hover,#tabs details[open] summary{background:#e9eff4;color:#22394e;border-color:#3d546b}
+#tabs .menu{position:absolute;top:100%;left:0;display:grid;min-width:185px;padding:5px;background:white;border:1px solid var(--border);border-radius:8px;box-shadow:0 7px 20px #3427181c;z-index:4}
+#tabs .menu>*{text-align:left;border-radius:4px}
+#tabs .menu>*:hover,#tabs [aria-current=page]{background:#edf2f6}
+#tabs select,#tabs .search{background:white;border:1px solid var(--border);border-radius:6px;padding:7px}
+#tabs .push{margin-left:auto}
+#tabs .export .menu{left:auto;right:0}
+@media(max-width:600px){#tabs details:not(.export) summary,#tabs a.home{font-size:12px;padding:6px 4px}#tabs .push{display:none}#tabs select,#tabs .search,#tabs .export summary{font-size:12px;padding:6px 4px}}
+#tabs{--sans:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--border:#ded7c9}
+#tabs details{margin:0;padding:0;background:none;border:0}
+#tabs summary,#tabs .menu a{line-height:1.3;letter-spacing:normal;text-transform:none}
+.archive-head{position:sticky;top:0;z-index:100;background:#faf7f0;border-bottom:1px solid #ded7c9}
+.archive-head>a{display:block;text-align:center;font:700 clamp(18px,3vw,32px)/1.2 'Playfair Display',Georgia,serif;color:#211e19;text-decoration:none;padding:12px}
+.archive-head>a small{display:block;font:500 13px/1.5 Inter,sans-serif;color:#36526e}
+@media(max-width:920px){.archive-head #tabs{justify-content:center;padding:4px}.archive-head #tabs .push{margin:0}.archive-head #tabs summary,.archive-head #tabs a.home{font-size:13px;padding:7px}}
+@media print{.archive-head{display:none}}

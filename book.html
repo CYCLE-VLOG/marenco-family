@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<title>The Marenco &amp; Mathias Family — Family Book</title>
+<script src="explorer-data.js"></script>
+<style>
+:root{color-scheme:only light}
+@page{size:A4;margin:18mm 16mm}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:860px;padding:24px;font-family:Georgia,'Times New Roman',serif;color:#1e1b18;font-size:11.5pt;line-height:1.5}
+h1{font-size:34pt;line-height:1.08;margin:.2em 0 .1em}
+h2{font-size:19pt;margin:1.6em 0 .4em;break-after:avoid}
+h3{font-size:13pt;margin:1.1em 0 .2em;break-after:avoid}
+h4{font-size:10pt;letter-spacing:.08em;text-transform:uppercase;color:#766e63;margin:14px 0 4px;font-family:Helvetica,Arial,sans-serif}
+p{margin:0 0 .6em}
+.cover{min-height:80vh;display:flex;flex-direction:column;justify-content:center;border-bottom:1px solid #dad3c6;padding-bottom:30px}
+.cover .kicker,.kicker{font-family:Helvetica,Arial,sans-serif;font-size:9.5pt;letter-spacing:.12em;text-transform:uppercase;color:#766e63}
+.cover p.lede{font-size:13pt;color:#4e4840;max-width:36em}
+.sans{font-family:Helvetica,Arial,sans-serif;font-size:9.5pt;color:#4e4840}
+.person{break-inside:avoid;border-top:1px solid #e2dbcd;padding:8px 0 10px}
+.person .nm{font-size:12.5pt;font-weight:600}
+.person .dates{font-family:Helvetica,Arial,sans-serif;font-size:9pt;color:#766e63}
+.person p{font-size:10.5pt;color:#4e4840;margin:3px 0 0}
+.chip{font-family:Helvetica,Arial,sans-serif;font-size:8pt;border:1px solid #ccc;border-radius:99px;padding:1px 7px;color:#555;white-space:nowrap}
+.chip.c-Possible{background:#fdf6e6;border-color:#ecd9a8;color:#7a5a10}
+.chip.c-Probable{background:#eaf1f8;border-color:#b9cfe3;color:#2c4a67}
+.chip.c-Contested,.chip.c-Supported{background:#fbecea;border-color:#e6b3ab;color:#7d281d}
+table{border-collapse:collapse;width:100%;font-family:Helvetica,Arial,sans-serif;font-size:8.5pt;margin:6px 0}
+th,td{border:1px solid #dad3c6;padding:4px 6px;text-align:left;vertical-align:top}
+th{background:#faf8f3;color:#766e63;text-transform:uppercase;letter-spacing:.05em;font-size:7.5pt}
+.tl{font-family:Helvetica,Arial,sans-serif;font-size:9.5pt}
+.tl .row{display:flex;gap:10px;border-top:1px solid #e2dbcd;padding:4px 0}
+.tl .yr{width:44px;flex:none;font-family:'Courier New',monospace;color:#4e4840}
+.q{border-top:1px solid #e2dbcd;padding:8px 0;break-inside:avoid}
+.q b{font-size:11pt}
+.notes{font-size:10pt;color:#4e4840}
+a{color:#3d546b;text-decoration:underline;word-break:break-word}
+.bookfig{margin:12px 0 14px;break-inside:avoid}
+.bookfig img{max-width:100%;max-height:112mm;width:auto;height:auto;display:block;border:1px solid #e2dbcd}
+.bookfig figcaption{font-family:Helvetica,Arial,sans-serif;font-size:8.5pt;color:#4e4840;margin-top:4px;line-height:1.4}
+</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/archive-nav.css?v=3">
+</head>
+<body>
+<header class="archive-head">
+  <a href="index.html#tree">The Marenco &amp; Mathias Family<small>← Back to family tree</small></a>
+  <nav id="tabs" data-root="" aria-label="Family archive"></nav>
+  <script src="assets/archive-nav.js?v=9"></script>
+</header>
+<div id="book"></div>
+<script>
+const D=window.EXPLORER_DATA, P=D.persons;
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+const LINE={marenco:'Marenco / Bernis',cazenave:'Casaucau / Hourcade',mathias:'Mathias / Serpa',azevedo:'Azevedo / Bettencourt',center:'Marenco & Mathias'};
+function splitRow(l){return l.trim().replace(/^\|/,'').replace(/\|$/,'').split('|').map(c=>c.trim());}
+function md(src){
+  const lines=String(src||'').replace(/\r/g,'').split('\n');
+  const inl=s=>esc(s).replace(/\[\[([A-Z]{3}-\d{4})\]\]/g,'$1').replace(/&lt;(https?:\/\/.+?)&gt;/g,'<a href="$1">$1</a>').replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/\*([^*]+)\*/g,'<i>$1</i>').replace(/`([^`]+)`/g,'$1');
+  let out=[],i=0;
+  while(i<lines.length){const l=lines[i];
+    if(!l.trim()){i++;continue;}
+    let m=l.match(/^(#{1,4})\s+(.*)/);
+    if(m){const h=Math.min(m[1].length+1,4);out.push(`<h${h}>${inl(m[2])}</h${h}>`);i++;continue;}
+    let im=l.match(/^!\[([^\]]*)\]\(([^)]+)\)\s*$/);
+    if(im){out.push(`<figure class="bookfig"><img src="${esc(im[2])}" alt="">${im[1]?`<figcaption>${inl(im[1])}</figcaption>`:''}</figure>`);i++;continue;}
+    if(/^\|/.test(l)&&i+1<lines.length&&/^\|[\s:|-]+\|?\s*$/.test(lines[i+1])){const hd=splitRow(l);i+=2;const rs=[];while(i<lines.length&&/^\|/.test(lines[i])){rs.push(splitRow(lines[i]));i++;}
+      out.push('<table><thead><tr>'+hd.map(c=>`<th>${inl(c)}</th>`).join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr>'+r.map(c=>`<td>${inl(c)}</td>`).join('')+'</tr>').join('')+'</tbody></table>');continue;}
+    if(/^>\s?/.test(l)){const b=[];while(i<lines.length&&/^>\s?/.test(lines[i])){b.push(lines[i].replace(/^>\s?/,''));i++;}out.push('<p style="border-left:2px solid #ccc;padding-left:10px;color:#555"><i>'+inl(b.join(' '))+'</i></p>');continue;}
+    if(/^\s*[-*]\s+/.test(l)){const b=[];while(i<lines.length&&/^\s*[-*]\s+/.test(lines[i])){b.push('<li>'+inl(lines[i].replace(/^\s*[-*]\s+/,''))+'</li>');i++;}out.push('<ul>'+b.join('')+'</ul>');continue;}
+    if(/^\s*\d+\.\s+/.test(l)){const b=[];while(i<lines.length&&/^\s*\d+\.\s+/.test(lines[i])){b.push('<li>'+inl(lines[i].replace(/^\s*\d+\.\s+/,''))+'</li>');i++;}out.push('<ol>'+b.join('')+'</ol>');continue;}
+    const b=[];while(i<lines.length&&lines[i].trim()&&!/^(#{1,4}\s|\||>\s?|\s*[-*]\s|\s*\d+\.\s)/.test(lines[i])){b.push(inl(lines[i]));i++;}
+    out.push('<p>'+b.join(' ')+'</p>');
+  }
+  return out.join('\n');
+}
+const byGen={};Object.values(P).forEach(p=>{byGen[p.generation]=(byGen[p.generation]||[]).concat([p]);});
+const GEN_TITLE={3:'The great-grandparents',2:'The grandparents',1:'The parents',0:'The central couple','-1':'The children of the central couple'};
+function firstName(p){return p.name.split(' ')[0];}
+function personBlock(p){
+  const places=[[p.birth_place,'b.'],[p.death_place,'d.']].filter(x=>x[0]).map(x=>`${x[1]} ${esc(x[0])}`).join(' · ');
+  const claims=p.claims.filter(c=>['birth','death','birth_place','death_place','married_to'].includes(c.predicate));
+  return `<div class="person"><span class="nm">${esc(p.name)}</span> <span class="dates">${esc(p.lifespan)} · ${esc(p.relation)} · ${esc(LINE[p.line]||p.line)}</span><br>
+    <span class="dates">${places}${p.id?` · ${esc(p.id)}`:''}</span>
+    ${p.summary?`<p>${esc(p.summary)}</p>`:''}
+    ${claims.length?`<table><thead><tr><th>fact</th><th>value</th><th>confidence</th><th>source</th></tr></thead><tbody>${claims.map(c=>`<tr><td>${esc(c.predicate)}</td><td>${esc(c.predicate==='married_to'&&P[c.object]?P[c.object].name:(c.value||''))}</td><td><span class="chip c-${esc(c.confidence)}">${esc(c.confidence)}${c.status==='Contested'?' · contested':''}</span></td><td>${esc(c.source_id||'')}</td></tr>`).join('')}</tbody></table>`:''}
+    ${p.notes?`<p class="notes">${esc(p.notes)}</p>`:''}
+  </div>`;
+}
+let html=`
+<section class="cover">
+  <div class="kicker">Family book · working draft · ${esc(D.meta.built_at)}</div>
+  <h1>The Marenco &amp; Mathias Family</h1>
+  <p class="lede">${esc(D.meta.subtitle)} — the Marenco / Bernis and Casaucau / Hourcade lines of Aquitaine, and the Mathias / Serpa and Azevedo / Bettencourt lines of the Azores.</p>
+  <p class="sans">${D.meta.stats.persons} people · ${D.meta.stats.claims} claims · ${D.meta.stats.sources} sources · ${D.meta.stats.timeline} timeline events · ${D.meta.stats.disputes} open questions · ${D.meta.stats.stories} stories<br>
+  Built from the Marenco &amp; Mathias archive, updated ${esc(D.meta.built_at)} from the 26 December 2026 handoff package (research and films by Claude; John Heaton). Every fact carries its own confidence label (Confirmed, Probable, Possible or Guess) and its source code. The central couple's five children appear by first name only; no other living person is named.</p>
+</section>
+
+<h2>How to read this book</h2>
+<p>This book is generated from the family archive — a structured set of <i>claims</i>, each tied to a source and a confidence level. It is a <b>working draft</b>: the evidence runs from a chart photographed in December 2026 and typed family records to French civil registers, US censuses and vital indexes, passenger lists, newspapers, family letters and photographs. Where the sources disagree the reading is marked Contested and an open question is kept.</p>
+<table><thead><tr><th>Confidence</th><th>Meaning</th><th>Claims</th></tr></thead><tbody>
+<tr><td><span class="chip c-Confirmed">Confirmed</span></td><td>Stated by a record or document consulted</td><td>${D.meta.confidence.Confirmed||0}</td></tr>
+<tr><td><span class="chip c-Probable">Probable</span></td><td>Supported by a secondary or compiled source but not yet seen on a record</td><td>${D.meta.confidence.Probable||0}</td></tr>
+<tr><td><span class="chip c-Possible">Possible</span></td><td>A reading from a family chart — an unsourced compiled tree</td><td>${D.meta.confidence.Possible||0}</td></tr>
+<tr><td><span class="chip c-Guess">Guess</span></td><td>An inference the research does not yet support with evidence</td><td>${D.meta.confidence.Guess||0}</td></tr>
+<tr><td><span class="chip c-Contested">Contested</span></td><td>The sources disagree; both readings kept and an open question raised</td><td>${D.meta.stats.disputes} open questions</td></tr>
+</tbody></table>
+<p class="sans">Living relatives are shown by first name, photo (or silhouette), and position in the tree only — no surnames, dates, places, or notes. Photographs of the unidentified four on the porch (house-early.jpg) are withheld, and the rejected chart names Guillaume Hourcade and Victorina Bellebarde are left off.</p>
+`;
+[4,3,2,1,0,-1].forEach(g=>{
+  const list=(byGen[g]||[]).sort((a,b)=>(a.line+a.name).localeCompare(b.line+b.name));
+  if(!list.length)return;
+  html+=`<h2>${GEN_TITLE[g]||('Generation '+g)}</h2>`;
+  list.forEach(p=>html+=personBlock(p));
+});
+html+=`<h2>Stories</h2>`;
+D.stories.forEach(s=>{html+=`<div><div class="kicker">${esc(s.id)} · Draft</div>${md(s.body)}</div>`;});
+html+=`<h2>Timeline</h2><div class="tl">`;
+D.timeline.forEach(t=>{html+=`<div class="row"><span class="yr">${esc(t.year||'—')}</span><span><b>${esc(t.title)}</b>${t.place?' — '+esc(t.place):''} <span class="chip c-${esc(t.confidence||'Possible')}">${esc(t.confidence||'')}</span></span></div>`;});
+html+=`</div>`;
+html+=`<h2>Open questions</h2>`;
+D.disputes.forEach(q=>{html+=`<div class="q"><div class="kicker">${esc(q.id)} · ${esc(q.status||'Open')}</div><b>${esc(q.question)}</b>`;
+  (q.interpretations||[]).forEach(it=>{html+=`<p><i>${esc(it.label)}</i> — ${esc(it.summary)}</p>`;});
+  if(q.unresolved&&q.unresolved.length)html+=`<p class="sans"><b>Unresolved:</b> ${q.unresolved.map(esc).join(' ')}</p>`;
+  if(q.next_steps&&q.next_steps.length)html+=`<p class="sans"><b>Next steps:</b> ${q.next_steps.map(esc).join(' ')}</p>`;
+  html+=`</div>`;});
+html+=`<h2>Sources</h2>`;
+Object.values(D.sources).forEach(s=>{html+=`<div class="person"><span class="nm">${esc(s.id)} · ${esc(s.title||'')}</span> <span class="dates">${esc(s.type||'')}${s.date?' · '+esc(s.date):''}</span>${s.excerpt?`<p>${esc(s.excerpt)}</p>`:''}${s.reliability?`<p class="notes">Reliability: ${esc(s.reliability)}</p>`:''}</div>`;});
+html+=`<h2>Method decisions</h2>`;
+D.decisions.forEach(d=>{html+=`<div class="q"><span class="kicker">${esc(d.id)} · ${esc(d.status||'')} · ${esc(d.date||'')}</span><br><b>${esc(d.title)}</b><p>${esc(d.decision||d.section||'')}</p></div>`;});
+html+=`<p class="sans" style="margin-top:24px;border-top:1px solid #dad3c6;padding-top:10px">The Marenco &amp; Mathias Family archive · working draft, built ${esc(D.meta.built_at)} · every fact labelled and sourced · living people withheld · generated by tools/build_explorer_from_handoff.py from the 26 December 2026 handoff package.</p>`;
+document.getElementById('book').innerHTML=html;
+</script>
+</body>
+</html>

@@ -1,0 +1,2059 @@
+0 HEAD
+1 SOUR MARENCO_FAMILY_ARCHIVE
+2 VERS 0.2.0
+2 NAME The Marenco & Mathias Family archive
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 SUBM @U1@
+1 DATE 28 DEC 2026
+1 FILE Marenco family — draft export built 2026-12-28; every fact carries its certainty in a NOTE
+0 @U1@ SUBM
+1 NAME Marenco Family Archive
+0 @I1@ INDI
+1 NAME June
+1 SEX U
+1 NOTE Living relative — first name and tree position only.
+1 FAMC @F1@
+1 NOTE Archive id june · Marenco & Mathias · June
+0 @I2@ INDI
+1 NAME John Michael Marenco
+2 GIVN John Michael
+2 SURN Marenco
+1 SEX M
+1 BIRT
+2 DATE 3 JUN 1927
+2 PLAC Castro Street, Mountain View, California
+2 NOTE Confirmed · 3 June 1927, Mountain View · source S2, S3, S14
+2 SOUR @S2@
+2 SOUR @S5@
+2 SOUR @S6@
+1 DEAT
+2 DATE 14 JUN 2004
+2 NOTE Confirmed · 14 June 2004, Mountain View. A newspaper notice says 15 June · source S3, S14, S45
+2 SOUR @S5@
+2 SOUR @S6@
+2 SOUR @S29@
+1 BURI
+2 PLAC Alta Mesa Memorial Park, Apricot Section, Subsection 5
+2 NOTE Confirmed · Alta Mesa Memorial Park, Apricot Section, Subsection 5 · source S15, N48
+2 SOUR @S9@
+2 SOUR @S104@
+1 FAMC @F2@
+1 FAMS @F1@
+1 NOTE Everyone called him Jack; his grandfather's letters call him Jackie. He grew up in Mountain View in a house
+2 CONT full of relatives during the Depression, handed out uniforms at Camp Beale as the war ended, and spent 36
+2 CONT years on PG&E line crews. He kept a 1982 letter of thanks for a job done on time in bad weather.
+1 NOTE Confirmed · Known as: Jack; “Jackie” in his grandfather’s letters (F8, family)
+1 NOTE Probable · Childhood: At school in Mountain View in 1933, in a shared house with his grandfather Michel.
+2 CONT Brought home a good report card in November 1934 (F8)
+1 NOTE Possible · Also written: John Mitchel (birth index); “Moranco” by clerical error
+1 NOTE Confirmed · Parents: John Charles Marenco and Lucy Casaucau (S3, S20, S21)
+1 NOTE Possible · Married: Isabel Mathias, about 1945–1950; record not found (S17)
+1 NOTE Confirmed · Army: Drafted 9 August 1945; infantry basic training, then supply clerk, Private First Class, at
+2 CONT Camp Beale, California. Left 29 December 1946 (F1, N14)
+1 NOTE Probable · Schooling: Mountain View High School, Castro Street, the family says. Four years of high school, by
+2 CONT his Army record (N14, family)
+1 NOTE Probable · Met Isabel: He went hunting with her brothers (family)
+1 NOTE Probable · Home: 872 Alma Street, Mountain View, on leaving the Army in 1946 (F1)
+1 NOTE Probable · Later home: 2419 Tamalpais, Mountain View, by 1959 (F9)
+1 NOTE Possible · Early work: Warehouseman in a Palo Alto cannery for nine months, before the Army (F1)
+1 NOTE Confirmed · Work: PG&E line crews: apprentice lineman in 1950, foreman by 1959, commended in 1982. Retired
+2 CONT after 36 years, his obituary says (S17, S1, F11, N48)
+1 NOTE Confirmed · Remembered as: “An avid outdoorsman” (N48)
+1 NOTE Probable · Brothers and sisters: John, the elder, born 21 June 1926, who died young and is buried at Alta
+2 CONT Mesa, the family says; Albert, 1933 to 2006; and Loraine, Norma and James (N73, S13, S20, N107, family)
+1 NOTE Confirmed · Funeral: 21 June 2004, Saint Joseph Catholic Church, Mountain View (N48)
+1 NOTE Guess · Worth noting: “Mitchel” also appears in his baker grandfather’s death record. He may have been named
+2 CONT for him (S53)
+1 NOTE Archive id jm · Marenco / Bernis · father
+0 @I3@ INDI
+1 NAME Isabel Mathias Marenco
+2 GIVN Isabel Mathias
+2 SURN Marenco
+1 SEX F
+1 BIRT
+2 DATE 13 AUG 1928
+2 PLAC Modesto, Ceres, Hughson and Turlock, California
+2 NOTE Confirmed · 13 August 1928, Stanislaus County; family then at Hughson · source S5, S14, S22
+2 SOUR @S3@
+2 SOUR @S6@
+2 SOUR @S15@
+1 DEAT
+2 DATE 2009
+2 NOTE Probable · 28 or 29 November 2009, Mountain View · source S14, S37, S45
+2 SOUR @S6@
+2 SOUR @S28@
+2 SOUR @S29@
+1 BURI
+2 PLAC Alta Mesa Memorial Park, Palo Alto
+2 NOTE Probable · Alta Mesa Memorial Park, Palo Alto · source S15
+2 SOUR @S9@
+1 FAMC @F3@
+1 FAMS @F1@
+1 NOTE Born in the Central Valley dairy country to a mother from the Azores and a father from Half Moon Bay. She grew
+2 CONT up in the Portuguese side of Mountain View and married Jack by 1950. In a photo from later life she is
+2 CONT laughing, with long grey hair and a medal on a purple ribbon that nobody has yet explained.
+1 NOTE Possible · Also written: Isabel Mary (birth index); Isabel May (family certificate)
+1 NOTE Confirmed · Parents: Manuel J. Mathias and Mary Azevedo (S5, S22)
+1 NOTE Confirmed · Lived: Hughson, then the Mountain View area by 1940 (S22)
+1 NOTE Probable · Schooling: Mountain View High School, Castro Street (family)
+1 NOTE Probable · Met Jack: He went hunting with her brothers (family)
+1 NOTE Probable · Sisters and brothers: Mary Louise Faustino Macedo and Lena Faustino Green (half-sisters); Larry,
+2 CONT Eddie, Ray, David and Louie Mathias, all now deceased (S7, S22, S23, S27, F10, N105, N106)
+1 NOTE Archive id isabel · Mathias / Serpa · mother
+0 @I4@ INDI
+1 NAME John Charles Marenco
+2 GIVN John Charles
+2 SURN Marenco
+1 SEX M
+1 BIRT
+2 DATE 21 JUN 1907
+2 PLAC Castro Street, Mountain View, California
+2 NOTE Probable · 21 June 1907, San Francisco; his draft card says 20 June · source F7, S30, S62
+2 SOUR @S49@
+2 SOUR @S24@
+2 SOUR @S23@
+1 DEAT
+2 DATE 21 APR 1949
+2 NOTE Confirmed · 21 April 1949, Santa Clara County, aged 41 · source S29, S62
+2 SOUR @S19@
+2 SOUR @S23@
+1 ADOP
+2 DATE 8 JAN 1918
+2 NOTE Probable · John Bernis becomes John Charles Marenco
+1 FAMC @F4@
+1 FAMS @F2@
+1 NOTE Adopted by Paul Marenco — see adoption event
+1 NOTE Born John Bernis six months after his father probably died. Raised over and around a shop in North Beach by a
+2 CONT French mother and an Italian stepfather, adopted at ten, motherless at fifteen, married at eighteen, and gone
+2 CONT at forty-one. The family surname exists because of him.
+1 NOTE Probable · Birth name: John Bernis (F7)
+1 NOTE Confirmed · Birth parents: John (Jean Toussaint) Bernis, who probably died before the birth, and Josephine
+2 CONT Court (F6, F7, N57, N67)
+1 NOTE Confirmed · Half-brothers and half-sister: Peter and Paul Marenco, twins, born 8 March 1920; Rosalie Josephine
+2 CONT Marenco, 1921–2000 (N67, N81, N82, N80)
+1 NOTE Probable · Adopted: By his stepfather Paul Marenco, 8 January 1918, aged ten and a half (F7, F3)
+1 NOTE Probable · Married: Lucy Casaucau, 8 April 1926, San Francisco; also indexed 21 April (S32, S24)
+1 NOTE Confirmed · Lived: With his in-laws in Mountain View, 1930; Fremont Township, 1940 (S21, S20)
+1 NOTE Probable · Work: Short jobs only in 1933, working again by 1934 (F8)
+1 NOTE Probable · Work: Bank of America, 1940 (S30)
+1 NOTE Probable · Photograph: With his mother and Paul Marenco, about 1918; with his son John Michael, about 1930
+2 CONT (F2, F3)
+1 NOTE Archive id jc · Marenco / Bernis · father's father
+0 @I5@ INDI
+1 NAME Lucy Casaucau Marenco
+2 GIVN Lucy Casaucau
+2 SURN Marenco
+1 SEX F
+1 BIRT
+2 PLAC Mayfield, California
+2 NOTE Probable · Christmas Eve, 24 December 1905, Mayfield, California. Her ages in three censuses fit exactly ·
+3 CONT source F7, S18, S20, S21
+2 SOUR @S49@
+2 SOUR @S11@
+2 SOUR @S13@
+2 SOUR @S14@
+1 DEAT
+2 DATE 5 OCT 1956
+2 NOTE Confirmed · 5 October 1956, Santa Clara County, aged 50. Indexed as Lucie Marie Morenco · source N54, F6
+2 SOUR @S110@
+2 SOUR @S48@
+1 FAMC @F5@
+1 FAMS @F2@
+1 NOTE The baker's daughter, born on Christmas Eve in a town that no longer exists. She held a crowded house together
+2 CONT through the Depression, was widowed at 43, and headed her own household in 1950.
+1 NOTE Probable · Also written: Lucie Marie Casaucau, on the back of the family portrait; “Lucy Marie Cazenave” on
+2 CONT the chart (F4, S47)
+1 NOTE Confirmed · Parents: Michel Casaucau and Jennie Hourcade (S21, S52, N54)
+1 NOTE Probable · Married: John Charles Marenco, 8 April 1926, San Francisco (S32)
+1 NOTE Confirmed · Lived: In her father’s home, 1930; head of her own in Mountain View, 1950, with brother Andrew
+2 CONT (S21, S18)
+1 NOTE Archive id lucy · Casaucau / Hourcade · father's mother
+0 @I6@ INDI
+1 NAME Manuel Joe Mathias
+2 GIVN Manuel Joe
+2 SURN Mathias
+1 SEX M
+1 BIRT
+2 DATE 21 APR 1892
+2 PLAC Half Moon Bay, California
+2 NOTE Confirmed · 21 April 1892, Half Moon Bay · source S33, S62
+2 SOUR @S20@
+2 SOUR @S23@
+1 DEAT
+2 DATE 7 OCT 1970
+2 NOTE Confirmed · 7 October 1970, Mountain View · source S33, S62, N44
+2 SOUR @S20@
+2 SOUR @S23@
+2 SOUR @S100@
+1 BURI
+2 PLAC Santa Clara Mission Cemetery
+2 NOTE Probable · Santa Clara Mission Cemetery · source S57
+2 SOUR @S41@
+1 FAMC @F6@
+1 FAMS @F3@
+1 NOTE He lost his father as a baby and was counted in 1900 as 'Manuel Martin', his stepfather's name. He took
+2 CONT Mathias back, served as a corporal in the First World War, worked as a hired man, and at 58 was a night
+2 CONT watchman in a grocery warehouse. In 1950 his mother was living with him.
+1 NOTE Possible · Also written: Manuel Joseph; probably “Manuel Matthewson” in 1910
+1 NOTE Confirmed · Mother: Isabel “Belle” Serpa. He is her son in the 1900 census, and she is his mother in the 1950
+2 CONT one (N61, N75)
+1 NOTE Confirmed · Childhood: Counted as Manuel Martin, 8, with his mother and stepfather near Half Moon Bay in 1900
+2 CONT (N61)
+1 NOTE Probable · Father: Manuel J. Mathias, who married an Isabel at Half Moon Bay in January 1891 (N39, N41, N44,
+2 CONT S38, S57)
+1 NOTE Probable · Army: Corporal, Company A, 9th Infantry, First World War, from his headstone (N44)
+1 NOTE Probable · Half-brothers and half-sisters: Antone, Isabelle, Joseph, Alfred, John and Mary Capote (N43, N44)
+1 NOTE Probable · Married: Mary Azevedo Faustino, 1921; record not found (N44, S23, S7)
+1 NOTE Confirmed · Lived: San Mateo County, 1910; Ceres, 1930; Mountain View, 1940; Fremont Township, 1950 (S19, S22,
+2 CONT S23)
+1 NOTE Confirmed · Work: Hired man in 1910; night watchman at a grocery warehouse in 1950 (S19, S34)
+1 NOTE Archive id mj · Mathias / Serpa · mother's father
+0 @I7@ INDI
+1 NAME Mary Enos Azevedo
+2 GIVN Mary Enos
+2 SURN Azevedo
+1 SEX F
+1 BIRT
+2 DATE 1900
+2 PLAC Half Moon Bay, California
+2 NOTE Probable · 17 January 1900 or 1901, Azores. Find a Grave says 1900 · source S35, S36, S62, N45
+2 SOUR @S21@
+2 SOUR @S27@
+2 SOUR @S23@
+2 SOUR @S101@
+1 DEAT
+2 DATE 26 DEC 1980
+2 NOTE Confirmed · 26 December 1980, Santa Clara County · source S35, S62
+2 SOUR @S21@
+2 SOUR @S23@
+1 BURI
+2 PLAC Santa Clara Mission Cemetery
+2 NOTE Probable · Santa Clara Mission Cemetery · source S35
+2 SOUR @S21@
+1 FAMC @F7@
+1 FAMS @F3@
+1 FAMS @F31@
+1 NOTE She came from the Azores as a child, married on her birthday, and was a widow with two girls by twenty. Her
+2 CONT second marriage brought June's mother. She lived to eighty or so and is remembered through the house on Wright
+2 CONT Avenue.
+1 NOTE Possible · Also written: Mary A. Mathias; Mary Azevedo Faustino Mathias
+1 NOTE Probable · Parents: Manuel Enos Azevedo and a mother born Bettencourt (S35, S36)
+1 NOTE Confirmed · First marriage: Joseph Faustino, 17 January 1917, Modesto (S36)
+1 NOTE Probable · Widowed: 1920, if the Joseph Faustino buried at Half Moon Bay is hers (N1)
+1 NOTE Probable · Second marriage: Manuel J. Mathias, 1921; record not found (N45, S7, S23)
+1 NOTE Probable · Children: Mary Louise and Lena Faustino; Lawrence, Edward, Isabel, Raymond, David and Louis Mathias
+2 CONT (N45, S7, S19, S22, S23, F10)
+1 NOTE Probable · Lived: Azores, Modesto, Half Moon Bay, Hughson, Ceres, Mountain View area (S22, S23, N2)
+1 NOTE Archive id mary · Azevedo / Bettencourt · mother's mother
+0 @I8@ INDI
+1 NAME Paul Marenco
+2 GIVN Paul
+2 SURN Marenco
+1 SEX M
+1 BIRT
+2 DATE 17 OCT 1881
+2 PLAC North Beach and Stockton Street, San Francisco
+2 NOTE Confirmed · 17 October 1881, Italy, as were his parents · source N52, N80
+2 SOUR @S108@
+2 SOUR @S136@
+1 DEAT
+2 DATE 23 APR 1959
+2 NOTE Possible · 23 April 1959, San Francisco, if he is the Paul Marenco born abroad in the death index · source N53
+2 SOUR @S109@
+1 ADOP
+2 DATE 8 JAN 1918
+2 NOTE Probable · John Bernis becomes John Charles Marenco
+1 ADOP
+2 DATE 23 APR 1959
+2 NOTE Possible · A Paul Marenco dies in San Francisco
+1 FAMS @F32@
+1 NOTE An Italian who came in 1904 and waited tables in North Beach. He married a French widow with a small son,
+2 CONT worked as salesman in her shop, and gave the boy his name. He is not June's blood relative, but he is the
+2 CONT reason she is a Marenco.
+1 NOTE Probable · Came to America: 1904, by the 1920 census (N80)
+1 NOTE Confirmed · Children: The twins Peter and Paul, 1920, and Rosalie, 1921; and John, by adoption (N67, N81, N82)
+1 NOTE Confirmed · Married: Josephine Bernis, 19 July 1911, San Francisco, by a priest. He was 29 (N51)
+1 NOTE Probable · Citizen: Listed as a United States citizen on his draft card, so he was probably naturalized before
+2 CONT 1918 (N52)
+1 NOTE Probable · Link: Married John Charles’s widowed mother Josephine, then adopted him (F7, F3)
+1 NOTE Probable · Adoption: 8 January 1918, San Francisco Superior Court, volume 114, page 117 (F7)
+1 NOTE Probable · Photograph: Studio portrait with Josephine and John Charles. See Stories (F3)
+1 NOTE Probable · Work: Waiter, 1911 to 1913; salesman in Josephine’s dry goods shop, 1915; listed as its owner, 1918
+2 CONT and 1919; waiter again, 1922 (N37, N49)
+1 NOTE Probable · Home: 1245c Stockton Street, with Josephine, 1918 (N37)
+1 NOTE Possible · Possible arrival: A Paolo Marenco, 23, a single butcher from Novi Ligure, landed at New York on the
+2 CONT Montevideo from Genoa on 11 April 1904. The year is right, and his age is within a year of Paul’s, but nothing
+2 CONT yet ties him to San Francisco (N38, N52)
+1 NOTE Possible · Still unknown: His home town in Italy
+1 NOTE Archive id adopt · Marenco / Bernis · adopted John Charles; not a blood relative
+0 @I9@ INDI
+1 NAME John (Jean Toussaint) Bernis
+2 GIVN John (Jean Toussaint)
+2 SURN Bernis
+1 SEX M
+1 BIRT
+2 DATE 1 NOV 1886
+2 PLAC Buzy, Béarn, France
+2 NOTE Confirmed · 1 November 1886, Buzy, as Jean Toussaint. The family tree has the same birthday · source N19, N57,
+3 CONT F6
+2 SOUR @S75@
+2 SOUR @S113@
+2 SOUR @S48@
+1 DEAT
+2 DATE 17 DEC 1906
+2 NOTE Possible · 17 December 1906, California, aged 20. The Oakland cemetery listing says 19 December, which could
+3 CONT be the burial date · source F6, S58
+2 SOUR @S48@
+2 SOUR @S42@
+1 FAMC @F8@
+1 FAMS @F4@
+1 NOTE June's most elusive great-grandfather. He was born in Buzy on All Saints' Day, finished brass in San Francisco
+2 CONT at eighteen, and was probably dead at twenty, before his son was born.
+1 NOTE Confirmed · Link: The 1916 notice calls John Charles the grandson of Jean-Baptiste and Marie Bernis, and
+2 CONT Josephine their daughter-in-law. So their son was his father (N57, F7)
+1 NOTE Confirmed · First name: John, in the 1905 marriage index and on the family tree. The adoption note does not
+2 CONT name him (N98, F6)
+1 NOTE Probable · Lived: 10 Caroline Place, San Francisco, in 1905, with his parents, brother and uncle (N72)
+1 NOTE Probable · Work: Brass finisher, 1905, listed as Jean C. Bernis (N72)
+1 NOTE Confirmed · Married: Josephine Court, 14 June 1905, San Francisco. The index spells him “Bermis” (N98)
+1 NOTE Probable · Children: Probably John Baptist, who lived only from January to September 1906; and John Charles,
+2 CONT born in June 1907 (N94, N58, F7)
+1 NOTE Confirmed · Brother: Charles Léon Bernis, living in San Francisco in 1916 (N57)
+1 NOTE Archive id jbern · Marenco / Bernis · great-grandfather
+0 @I10@ INDI
+1 NAME Josephine Court
+2 GIVN Josephine
+2 SURN Court
+1 SEX F
+1 BIRT
+2 DATE 11 JAN 1887
+2 PLAC Guillestre and Eygliers, Hautes-Alpes, France
+2 NOTE Probable · 11 January 1887, at one in the morning, La Font, a hamlet of Eygliers, Hautes-Alpes. Registered as
+3 CONT Thérèse Joséphine Léontine Court · source N95
+2 SOUR @S151@
+1 DEAT
+2 DATE 22 JUL 1922
+2 NOTE Confirmed · 22 July 1922, aged 35 · source N67, N83, F6
+2 SOUR @S123@
+2 SOUR @S139@
+2 SOUR @S48@
+1 BURI
+2 PLAC The Italian cemetery, probably in Colma. Funeral by Valente, Marini, Perata & Co., book 5, page 354
+2 NOTE Probable · The Italian cemetery, probably in Colma. Funeral by Valente, Marini, Perata & Co., book 5, page 354
+3 CONT · source N83
+2 SOUR @S139@
+1 ADOP
+2 DATE 8 JAN 1918
+2 NOTE Probable · John Bernis becomes John Charles Marenco
+1 FAMC @F9@
+1 NOTE Link to parents: Probable (drawn dashed on the site)
+1 FAMS @F4@
+1 FAMS @F32@
+1 NOTE One of the strongest people in this story. She arrived from France at about fourteen, was widowed and a mother
+2 CONT before twenty-one, and had her own shop by about twenty-five. She died at about thirty-five, leaving four
+2 CONT children, three of them under three.
+1 NOTE Note: Her parents were found in December 2026: Louis Honoré Court, farmer at La Font, Eygliers, and Marie
+2 CONT Claire Mathieu, of Saint-Martin-de-Queyrières. The link is Probable and the lines are dashed; see Q2 in Open
+2 CONT Questions.
+1 NOTE Confirmed · Link: John Charles’s mother: Josephine Bernis in the adoption note, and the Bernises’
+2 CONT daughter-in-law “Joséphine Marinco” in 1916 (F7, N57)
+1 NOTE Confirmed · Maiden name: Court. The city’s register of her 1911 marriage gives “Josephine Court” as her name
+2 CONT before she was first married. The birth index for her children agrees. It is an old name in Guillestre and
+2 CONT Eygliers, Hautes-Alpes (N93, N81, N94, F6, N69)
+1 NOTE Confirmed · Also written: Josephine Bernis; Joséphine Marinco; Josephine Marengo, in the 1920 census (N51,
+2 CONT N57, N80)
+1 NOTE Probable · Why we think it is her: She is the only Court girl registered in Hautes-Alpes between January and
+2 CONT July 1887, the months her recorded ages point to. Her death notice names Hautes-Alpes. No French marriage or
+2 CONT death was found for her. No record yet names her parents in America (N95, N96, N51, N67, N80)
+1 NOTE Probable · Parents: Louis Honoré Court and Marie Claire Mathieu. Both parents were born in France, as the 1920
+2 CONT census says (N95, N80)
+1 NOTE Probable · Brothers and sisters: Four, and all died as babies: Louis Paul, 1885; one unnamed, 1889; and Louis
+2 CONT Romain and Anne Félicie, both registered on 29 April 1891 (N97)
+1 NOTE Confirmed · French or Italian?: French, by every record found: her 1911 marriage register, the 1920 census,
+2 CONT the undertaker’s book and her death notice. Her second husband was Italian, and Hautes-Alpes borders Italy
+2 CONT (N93, N67, N80, N83)
+1 NOTE Confirmed · First marriage: John (Jean Toussaint) Bernis, 14 June 1905, San Francisco. She was 18, if we have
+2 CONT her birth right (N98)
+1 NOTE Probable · Widowed: About December 1906, before their second son was born (F6, F7, N57)
+1 NOTE Possible · Place of death: Not settled. The undertaker’s index says Mountain View, which may be her home or
+2 CONT where she died. Earlier versions of this page said San Francisco (N83)
+1 NOTE Probable · Came to America: 1902, aged about 14, by the 1920 census (N80)
+1 NOTE Possible · An earlier voyage?: A Claire Mathieu, 31, landed at New York from Le Havre on La Bourgogne on 8
+2 CONT September 1892, with a Joséphine. Claire’s name and age fit Josephine’s mother exactly. But the child is put
+2 CONT down as four and a half, and ours was five years and eight months (N99)
+1 NOTE Probable · First child: Probably John Baptist Bernis, born 7 January 1906 to a mother née Court. He died of
+2 CONT meningitis at eight months, on 16 September 1906. His grandmother Mrs Bernis, of Oakland, ordered the funeral
+2 CONT (N94, N58)
+1 NOTE Confirmed · Children: John Charles, by John Bernis; then the twins Peter and Paul, and Rosalie, by Paul
+2 CONT Marenco (N67, N81, N82)
+1 NOTE Confirmed · Second marriage: Paul Marenco, 19 July 1911, San Francisco, by a priest. She was 24, and her name
+2 CONT was then Josephine Bernis (N51, F7)
+1 NOTE Probable · Work: Ran a dry goods shop at 1248 Stockton Street, from about 1912 to 1919. At first with a
+2 CONT partner, Jennie Camera (N37, N49)
+1 NOTE Probable · Lived: 36 Salmon Place, San Francisco, when she married in 1911; 1509 Mason Street, 1912; 1245
+2 CONT Stockton Street, 1915 to 1922 (N93, N37, N49)
+1 NOTE Probable · Photograph: Studio portrait with Paul and John Charles. See Stories (F3)
+1 NOTE Archive id court · Marenco / Bernis · great-grandmother
+0 @I11@ INDI
+1 NAME Romain Michel Casaucau
+2 GIVN Romain Michel
+2 SURN Casaucau
+1 SEX M
+1 BIRT
+2 DATE 28 SEP 1876
+2 PLAC Buzy, Béarn, France
+2 NOTE Confirmed · 28 September 1876, in the evening, Buzy, France. The 29th, in the death index, is the day the
+3 CONT birth was registered · source S48, F14, S53
+2 SOUR @S36@
+2 SOUR @S56@
+2 SOUR @S22@
+1 DEAT
+2 DATE 29 FEB 1940
+2 NOTE Probable · 29 February 1940, a leap day, Santa Clara County · source S53
+2 SOUR @S22@
+1 FAMC @F10@
+1 FAMS @F5@
+1 NOTE Registered as Romain, called Michel. He left Buzy at fourteen, learned to bake from his uncle, and built the
+2 CONT leading bakery in Mountain View. He lost it about 1931. His letters, funny, proud and a little ashamed of
+2 CONT owing money, are the family's best voice from the past.
+1 NOTE Confirmed · Also written: Michel; Michael; “Michael Romain Cazenave” on the chart. Signed his letters Romain,
+2 CONT Michel or R. M. Casaucau (F8, S48)
+1 NOTE Confirmed · Parents: Damien Casaucau and Anne Bignes (S48, S52)
+1 NOTE Confirmed · Emigrated: 1891, aged 14, on the Marseille from Bordeaux to New Orleans; list dated 13 August.
+2 CONT Then to Mayfield, California (S52, N31)
+1 NOTE Possible · Married: Jennie Hourcade, in Oakland; 22 May 1901 on the Ancestry tree. That is after son August’s
+2 CONT recorded birth in January 1900, so one date may be wrong (F6, S52, S53)
+1 NOTE Probable · Work: Learned baking from his uncle; owner of the Parisian Bakery, 360 Castro Street, Mountain
+2 CONT View, from 1922 or before until about 1931 (S52, N74)
+1 NOTE Probable · Later life: Still employed a driver about 1930. Out of work by April 1933, living with Lucy, John
+2 CONT Charles and Albert. Unwell in 1936 (F8)
+1 NOTE Probable · Children: August, George Albert, Lucy, Henrietta (Harriet) and Andrew (S52, S53, F4)
+1 NOTE Probable · Photographs: Family portrait, about 1909 or 1910. Also driving the bread wagon (F4, F5)
+1 NOTE Archive id michel · Casaucau / Hourcade · great-grandfather
+0 @I12@ INDI
+1 NAME Eugenie “Jennie” Hourcade
+2 GIVN Eugenie “Jennie”
+2 SURN Hourcade
+1 SEX F
+1 BIRT
+2 PLAC Buzy, Béarn, France
+2 NOTE Probable · Buzy, France · source F7, S52
+2 SOUR @S49@
+2 SOUR @S40@
+1 DEAT
+2 DATE 20 JUL 1928
+2 NOTE Confirmed · 20 July 1928, Santa Clara County, indexed as Eugenie Casaucau. The index says 49; by the Buzy
+3 CONT register she was 48. Certificate 38505 · source N55, F6, S21
+2 SOUR @S111@
+2 SOUR @S48@
+2 SOUR @S14@
+1 FAMC @F11@
+1 NOTE Link to parents: Probable (drawn dashed on the site)
+1 FAMS @F5@
+1 NOTE A dressmaker from Buzy who crossed at seventeen with ten dollars to join her sister. She raised five children
+2 CONT beside the bakery and died just before the hard years came.
+1 NOTE Note: Two names on the old chart, Guillaume Hourcade and Victorina Bellebarde, were checked and rejected as
+2 CONT Jennie's parents. They probably belong to a different Eugenie Hourcade. Her parents are Jean-Baptiste Hourcade
+2 CONT and Marie Paris (Probable).
+1 NOTE Probable · Birth date: 15 November 1879, at 10 in the evening; registered on the 16th as Jeanne Eugénie. The
+2 CONT Ancestry tree has the 16th too, but in 1882. The family note says 27 November 1878 (S48, F14, N32, F7, F6)
+1 NOTE Probable · Emigrated: On La Champagne, Le Havre 24 July to New York 1 August 1897, aged 17, a dressmaker, to
+2 CONT join her sister Clotilde in San Francisco (N32)
+1 NOTE Probable · Parents: Jean-Baptiste Hourcade and Marie Paris. The family tree says Guillaume Hourcade and
+2 CONT Victorina (S48, N32, N33)
+1 NOTE Probable · Married: Michel Casaucau, in Oakland (S52)
+1 NOTE Probable · Photograph: Standing in the family portrait, about 1909 or 1910; “Jenny” on the back (F4)
+1 NOTE Probable · Not to confuse: Eugenie Hourcade, born 1881, died 1968 in Alameda County (S62)
+1 NOTE Archive id jennie · Casaucau / Hourcade · great-grandmother
+0 @I13@ INDI
+1 NAME Manuel Jacinto Mathias
+2 GIVN Manuel Jacinto
+2 SURN Mathias
+1 SEX M
+1 BIRT
+2 DATE 1857
+2 PLAC Flores, Azores
+2 NOTE Possible · 14 February 1857. A compiled tree says Santa Cruz, Flores, Azores · source S57, S38
+2 SOUR @S41@
+2 SOUR @S32@
+1 DEAT
+2 DATE 1892
+2 NOTE Possible · 1892, about age 35, the year his presumed son was born · source S57, S39
+2 SOUR @S41@
+2 SOUR @S33@
+1 BURI
+2 PLAC Santa Clara Mission Cemetery. His stone reads “Grandfather”
+2 NOTE Probable · Santa Clara Mission Cemetery. His stone reads “Grandfather” · source S39, S57, N47
+2 SOUR @S33@
+2 SOUR @S41@
+2 SOUR @S103@
+1 FAMC @F12@
+1 NOTE Link to parents: Probable (drawn dashed on the site)
+1 FAMS @F6@
+1 NOTE Belle's first husband, twice her age when they married. He died the year his son was born. The family chart
+2 CONT and a compiled tree place him in Flores, the westernmost of the Azores.
+1 NOTE Probable · Married: Isabel Rodrigues, 29 January 1891, Half Moon Bay. He gave his age as 32, though a birth in
+2 CONT February 1857 would make him 33 (N39)
+1 NOTE Probable · Shares a grave entry: With Edward Mathias, US Navy, 1924–1978. The listing notes Manuel as
+2 CONT “Grandfather” (N41, S39)
+1 NOTE Archive id mm · Mathias / Serpa · great-grandfather
+0 @I14@ INDI
+1 NAME Isabel “Belle” Serpa Capote
+2 GIVN Isabel “Belle” Serpa
+2 SURN Capote
+1 SEX F
+1 BIRT
+2 DATE 19 DEC 1874
+2 PLAC San Luis Obispo, California
+2 NOTE Confirmed · 19 December 1874, California, in the state death index. Find a Grave adds San Luis Obispo; the
+3 CONT family tree says 16 December · source N59, N43, F6
+2 SOUR @S115@
+2 SOUR @S99@
+2 SOUR @S48@
+1 DEAT
+2 DATE 4 AUG 1955
+2 NOTE Confirmed · 4 August 1955, Mountain View, aged 80. Indexed as Isabel Capote · source N59, F6, N43
+2 SOUR @S115@
+2 SOUR @S48@
+2 SOUR @S99@
+1 BURI
+2 PLAC Our Lady of the Pillar, Half Moon Bay, St Matthew section, row G-22, plot 6, beside Antone Capote
+2 NOTE Confirmed · Our Lady of the Pillar, Half Moon Bay, St Matthew section, row G-22, plot 6, beside Antone Capote
+3 CONT · source N77, N43
+2 SOUR @S133@
+2 SOUR @S99@
+1 FAMC @F13@
+1 FAMS @F6@
+1 FAMS @F33@
+1 NOTE Belle has five surnames in the records: Rodrigues, Serpa, Mathias, Martin and Capote. She was a bride at
+2 CONT sixteen, a widow at seventeen, and the mother of seven. She outlived both husbands and ended her days with her
+2 CONT first child.
+1 NOTE Confirmed · Maiden name: Serpa in her death record; Rodrigues when she married in 1891. The family name was
+2 CONT probably Rodrigues Serpa (N59, N39, N60)
+1 NOTE Probable · Married: Manuel J. Mathias, 29 January 1891, Half Moon Bay, aged 16 (N39)
+1 NOTE Probable · Married again: Antone Martin Capote, as Antone Martin, 16 November 1895, Half Moon Bay, aged 20
+2 CONT (N39, N40, N43)
+1 NOTE Confirmed · Children: Manuel Mathias; then Antone, Isabelle, Joseph, Alfred, John and Mary Capote (N61, N43,
+2 CONT N75)
+1 NOTE Confirmed · Lived: Near Half Moon Bay until at least 1930; with her son Manuel at 982 Wright Avenue, Mountain
+2 CONT View, in 1950 (N61, N75, N78)
+1 NOTE Possible · Conflict: The 1910 census says both of Manuel’s parents were born in the Azores (S34)
+1 NOTE Archive id iserpa · Mathias / Serpa · great-grandmother
+0 @I15@ INDI
+1 NAME Manuel Enos Azevedo
+2 GIVN Manuel Enos
+2 SURN Azevedo
+1 SEX M
+1 BIRT
+2 DATE 20 JUN 1876
+2 NOTE Probable · 20 June 1876, Portugal, on his draft card. The family tree says 23 September, but he was 63 when he
+3 CONT died in July 1939, which fits June · source N62, N64, F6
+2 SOUR @S118@
+2 SOUR @S120@
+2 SOUR @S48@
+1 DEAT
+2 DATE 28 JUL 1939
+2 NOTE Confirmed · 28 July 1939, Stanislaus County, aged 63. Certificate 46045 · source N64, S58
+2 SOUR @S120@
+2 SOUR @S42@
+1 BURI
+2 PLAC Turlock Memorial Park, Lot 37, Block 11
+2 NOTE Probable · Turlock Memorial Park, Lot 37, Block 11 · source S58
+2 SOUR @S42@
+1 FAMC @F14@
+1 NOTE Link to parents: Probable (drawn dashed on the site)
+1 FAMS @F7@
+1 NOTE A farmer near Modesto, brown-eyed and stiff in the left knee. 'Enos' in the records stands for Inácio.
+1 NOTE Probable · Named as: The bride’s father on Mary’s 1917 marriage (S36)
+1 NOTE Probable · Also written: Manuel Egnacio Azevedo. Enos stands for Inácio (N62)
+1 NOTE Probable · Emigrated: 1900 or 1901 (S44, N63)
+1 NOTE Probable · Lived: Near Modesto, 1918; Ceres, 1920 and 1930. A widower by 1930 (N62, S44, N63)
+1 NOTE Probable · Work: Farmer (N62)
+1 NOTE Probable · Described: Medium height and build, brown eyes, brown hair, a stiff left knee (N62)
+1 NOTE Archive id maz · Azevedo / Bettencourt · great-grandfather
+0 @I16@ INDI
+1 NAME Maria (Anna?) Bettencourt
+2 GIVN Maria (Anna?)
+2 SURN Bettencourt
+1 SEX F
+1 BIRT
+2 DATE 1868
+2 NOTE Possible · 1868, or 1870 on the chart · source S58, S47
+2 SOUR @S42@
+2 SOUR @S35@
+1 DEAT
+2 DATE 1920
+2 NOTE Probable · 24 January 1920. A “Maria” was still in the Ceres household counted that month · source S58, S44
+2 SOUR @S42@
+2 SOUR @S34@
+1 BURI
+2 PLAC Turlock Memorial Park, same lot as Manuel Enos Azevedo
+2 NOTE Probable · Turlock Memorial Park, same lot as Manuel Enos Azevedo · source S58
+2 SOUR @S42@
+1 FAMC @F15@
+1 NOTE Link to parents: Probable (drawn dashed on the site)
+1 FAMS @F7@
+1 NOTE She is known mostly from her daughter's records and a cemetery list. She probably died in January 1920, when
+2 CONT influenza had returned to California.
+1 NOTE Note: Her father is not known; her mother is Isabelle Agusta (Possible).
+1 NOTE Probable · Maiden name: Bettencourt, from Mary’s death record (S35, S62)
+1 NOTE Possible · First name: Maria on the cemetery listing, Anna on the chart (S58, S47)
+1 NOTE Archive id bett · Azevedo / Bettencourt · great-grandmother
+0 @I17@ INDI
+1 NAME Jean-Baptiste “John B” Bernis
+2 GIVN Jean-Baptiste “John B”
+2 SURN Bernis
+1 SEX M
+1 BIRT
+2 DATE 10 APR 1859
+2 PLAC Buzy, Béarn, France
+2 NOTE Probable · 10 April 1859, Buzy, registered as Jean-Baptiste Carrey. His parents recognized him when they
+3 CONT married in 1865 · source N20, N21
+2 SOUR @S76@
+2 SOUR @S77@
+1 DEAT
+2 DATE 2 SEP 1919
+2 NOTE Probable · 2 September 1919, if he is the John B Bernis in the same Colma plot as Marie. The 1916 record calls
+3 CONT her married, not widowed, so he was still alive then · source S58, N57
+2 SOUR @S42@
+2 SOUR @S113@
+1 FAMC @F16@
+1 FAMS @F8@
+1 NOTE A baker in Buzy who became a cellarman in San Francisco. He was registered at birth under his mother's name
+2 CONT because his parents had not yet married.
+1 NOTE Confirmed · Link: Named as Marie’s husband, with a grandson Jean, in 1916. In Buzy he had a wife Marie and a
+2 CONT brother Pierre, as in the notice (N57, N65, N19, N20)
+1 NOTE Probable · Work: Baker in Buzy, 1885; cellarman in San Francisco, 1905 (N20, N72)
+1 NOTE Probable · Married: Marie Lassallette, 28 January 1885, Buzy (N20)
+1 NOTE Confirmed · Children: Jean Charles, 1885–1887; Jean Toussaint, 1886; and Charles Léon (N19, N30, N57)
+1 NOTE Probable · Emigrated: After August 1887, when Jean Charles died in Buzy, and before 1905 (N30, N72)
+1 NOTE Possible · Mix-up solved?: The family tree says 18 September 190–, with the last digit blurred. A baby named
+2 CONT John Baptist Bernis was buried on 18 September 1906, so the tree probably has the baby’s date (F6, N58)
+1 NOTE Archive id jbb · Marenco / Bernis · great-great-grandparent
+0 @I18@ INDI
+1 NAME Marie Lassallette Bernis
+2 GIVN Marie Lassallette
+2 SURN Bernis
+1 SEX F
+1 BIRT
+2 DATE 17 MAY 1858
+2 PLAC Ogeu, Béarn, France
+2 NOTE Probable · 17 May 1858, Ogeu, next to Buzy. The family tree says 1859, Buzy · source N20
+2 SOUR @S76@
+1 DEAT
+2 DATE 4 MAR 1916
+2 NOTE Confirmed · 4 March 1916, St Joseph’s Hospital, San Francisco, of heart disease, aged 57 years, 9 months and 7
+3 CONT days. That is within two weeks of her Ogeu birth date · source N57, N20, F6
+2 SOUR @S113@
+2 SOUR @S76@
+2 SOUR @S48@
+1 BURI
+2 DATE 7 MAR 1916
+2 PLAC 7 March 1916, Holy Cross, Colma, after Mass at Notre-Dame des Victoires
+2 NOTE Confirmed · 7 March 1916, Holy Cross, Colma, after Mass at Notre-Dame des Victoires · source N57, S58
+2 SOUR @S113@
+2 SOUR @S42@
+1 FAMC @F17@
+1 FAMS @F8@
+1 NOTE Her 1916 death notice, pasted into an undertaker's book, is the most valuable single record in this research.
+2 CONT It proved the whole Bernis line.
+1 NOTE Probable · Work: Farmer in Ogeu when she married (N20)
+1 NOTE Probable · Married: Jean-Baptiste Bernis, 28 January 1885 (N20)
+1 NOTE Confirmed · Lived: 10 Caroline Place, San Francisco, 1905; 54 John Street, a few blocks from Josephine’s shop,
+2 CONT 1916 (N72, N57)
+1 NOTE Archive id marieb · Marenco / Bernis · great-great-grandparent
+0 @I19@ INDI
+1 NAME Damien Casaucau
+2 GIVN Damien
+2 SURN Casaucau
+1 SEX M
+1 BIRT
+2 DATE 26 SEP 1842
+2 PLAC Buzy, Béarn, France
+2 NOTE Probable · 26 September 1842, Buzy · source S51
+2 SOUR @S39@
+1 DEAT
+2 DATE 10 SEP 1908
+2 NOTE Confirmed · 10 September 1908, at 7 in the morning, Buzy, aged 65 · source S50, F14
+2 SOUR @S38@
+2 SOUR @S56@
+1 FAMC @F18@
+1 FAMS @F10@
+1 NOTE A joiner whose family also kept cattle. He died at home in Buzy at seven in the morning, seventeen years after
+2 CONT his son Michel left.
+1 NOTE Confirmed · Married: Anne Bignes, 22 October 1867, Buzy. Both his parents were there (S49, F14)
+1 NOTE Confirmed · Work: Joiner, in 1867, 1876, 1879 and at his death. The family also ran a cattle farm (S49, F14,
+2 CONT N26, S52)
+1 NOTE Probable · Children: André, Marie Geneviève, Romain Michel and Pierre are in the registers. The biography
+2 CONT describes more (S48, S52)
+1 NOTE Archive id damien · Casaucau / Hourcade · great-great-grandparent
+0 @I20@ INDI
+1 NAME Anne “Annie” Bignes
+2 GIVN Anne “Annie”
+2 SURN Bignes
+1 SEX F
+1 BIRT
+2 DATE 23 SEP 1845
+2 PLAC Buzy, Béarn, France
+2 NOTE Confirmed · 23 September 1845, Buzy. Her marriage names the same parents and gives a fitting age · source S48,
+3 CONT S49
+2 SOUR @S36@
+2 SOUR @S37@
+1 FAMC @F19@
+1 FAMS @F10@
+1 NOTE She buried her husband, lost a son in the First World War, and was still running her own cattle farm in Buzy
+2 CONT at seventy-six.
+1 NOTE Possible · Also written: Vignes, in the 1922 biography and on the chart
+1 NOTE Confirmed · Married: Damien Casaucau, 22 October 1867, aged 22 (S49, F14)
+1 NOTE Confirmed · Work: Farmer when she married (F14)
+1 NOTE Probable · Later life: Still running her cattle farm in 1922, aged 76 (S52)
+1 NOTE Archive id annie · Casaucau / Hourcade · great-great-grandparent
+0 @I21@ INDI
+1 NAME Manuel Jacinto T. d. S. Mathias
+2 GIVN Manuel Jacinto T. d. S.
+2 SURN Mathias
+1 SEX M
+1 BIRT
+2 DATE 20 NOV 1831
+2 NOTE Possible · 20 November 1831, Azores · source F6
+2 SOUR @S48@
+1 DEAT
+2 DATE 24 JUL 1908
+2 NOTE Possible · 24 July 1908, Azores. So he seems never to have settled in California · source F6
+2 SOUR @S48@
+1 FAMS @F12@
+1 NOTE Possible · Link: Family chart only. “Jacinto” may belong to his son instead (S47, S57)
+1 NOTE Archive id mjt · Mathias / Serpa · great-great-grandparent
+0 @I22@ INDI
+1 NAME Maria Julia Emilia Bicho?
+2 GIVN Maria Julia Emilia
+2 SURN Bicho?
+1 SEX F
+1 BIRT
+2 DATE 10 MAR 1835
+2 NOTE Possible · 10 March 1835, Azores · source F6
+2 SOUR @S48@
+1 DEAT
+2 DATE AFT 24 JUL 1908
+2 NOTE Possible · After 24 July 1908, Portugal · source F6
+2 SOUR @S48@
+1 FAMS @F12@
+1 NOTE Possible · Full name: Cut off on the printout as “Maria Julia Emilia do de C d J Bi…”. Another tree calls her
+2 CONT Maria Bicho, so the two now agree (F6, S28)
+1 NOTE Archive id mje · Mathias / Serpa · great-great-grandparent
+0 @I23@ INDI
+1 NAME Joseph K. (José Rodrigues) Serpa
+2 GIVN Joseph K. (José Rodrigues)
+2 SURN Serpa
+1 SEX M
+1 BIRT
+2 DATE ABT 1850
+2 PLAC Pico, Azores
+2 NOTE Confirmed · About 1850, on the island of Pico, Azores, as were his parents · source N68, F6
+2 SOUR @S124@
+2 SOUR @S48@
+1 FAMS @F13@
+1 NOTE A Pico islander farming near Half Moon Bay by 1880. If he is Belle's father, he is the first of June's
+2 CONT ancestors known to have lived in California.
+1 NOTE Probable · Link: Isabel’s father on the family chart and on a FamilySearch tree, which lists Belle, with both
+2 CONT her husbands, as his daughter. Her death record gives her father’s surname as Serpa (S47, N59, N78)
+1 NOTE Confirmed · Lived: San Mateo County, Township 4, in 1880: a farmer of 30, with his wife Isabel and six
+2 CONT children (N68)
+1 NOTE Probable · In California: By about 1869, when his son John was born there (N68)
+1 NOTE Possible · Conflict: His daughter Isabel is 9 in that census. Belle should have been 5 (N68, N59)
+1 NOTE Possible · Full name: José Rodrigues Serpa, 1850 to 1926, on a FamilySearch tree (N78)
+1 NOTE Possible · Married: Isabel, in California in 1868, on the same tree (N78)
+1 NOTE Confirmed · Children: John, Maria, Isabel, Louisa, Joseph and Manuel, all born in California (N68)
+1 NOTE Archive id jserpa · Mathias / Serpa · great-great-grandparent
+0 @I24@ INDI
+1 NAME Isabel Serpa (the elder)
+2 GIVN Isabel Serpa (the
+2 SURN elder)
+1 SEX F
+1 BIRT
+2 DATE ABT 1850
+2 PLAC Pico, Azores
+2 NOTE Confirmed · About 1850, on the island of Faial, Azores, as were her parents. The family tree says Pico ·
+3 CONT source N68
+2 SOUR @S124@
+1 DEAT
+2 DATE 18 SEP 1906
+2 NOTE Possible · 18 September 1906, on the FamilySearch tree, with no source given. Not found in a list of early San
+3 CONT Mateo County deaths · source N78
+2 SOUR @S134@
+1 FAMS @F13@
+1 NOTE From Faial. Her maiden name is a mystery: a daughter's death record says 'Jesse Kendall', which may be a
+2 CONT misheard Portuguese name.
+1 NOTE Probable · Link: Belle’s mother on the family chart and on a FamilySearch tree. The 1880 census shows her as
+2 CONT Joseph’s wife, with a daughter Isabel whose age is four years out (S47, N68, N78)
+1 NOTE Possible · Maiden name: “Jesse Kendall”, from the 1940 death record of Marian Fortado, born in 1869, daughter
+2 CONT of Joe Serpa. She is probably the Maria of the 1880 census. The name is odd for a woman from Faial, so it may
+2 CONT be a mishearing (N79, N78)
+1 NOTE Confirmed · Lived: San Mateo County, Township 4, 1880. She could not read or write (N68)
+1 NOTE Archive id imserpa · Mathias / Serpa · great-great-grandparent
+0 @I25@ INDI
+1 NAME Mr Azevedo
+2 GIVN Mr
+2 SURN Azevedo
+1 SEX M
+1 FAMS @F14@
+1 NOTE Possible · Link: Surname only, on the family chart (S47)
+1 NOTE Archive id azf · Azevedo / Bettencourt · great-great-grandparent
+0 @I26@ INDI
+1 NAME Ms Silveira
+2 GIVN Ms
+2 SURN Silveira
+1 SEX F
+1 FAMS @F14@
+1 NOTE Possible · Link: Surname only, on the family chart (S47)
+1 NOTE Archive id silv · Azevedo / Bettencourt · great-great-grandparent
+0 @I27@ INDI
+1 NAME Isabelle Agusta
+2 GIVN Isabelle
+2 SURN Agusta
+1 SEX F
+1 FAMS @F15@
+1 NOTE Possible · Link: Named as mother of “Anna Bettencourt” on the family chart. Agusta may be a second given name,
+2 CONT not a surname (S47)
+1 NOTE Archive id iag · Azevedo / Bettencourt · great-great-grandparent
+0 @I28@ INDI
+1 NAME Louis Honoré Court
+2 GIVN Louis Honoré
+2 SURN Court
+1 SEX M
+1 BIRT
+2 DATE 27 OCT 1859
+2 PLAC Guillestre and Eygliers, Hautes-Alpes, France
+2 NOTE Probable · 27 October 1859, Eygliers · source N97
+2 SOUR @S153@
+1 DEAT
+2 DATE ABT 3 MAY 1891
+2 NOTE Probable · About 3 May 1891, Eygliers, aged 31, days after his twins were registered · source N97
+2 SOUR @S153@
+1 FAMC @F20@
+1 NOTE Link to parents: Probable (drawn dashed on the site)
+1 FAMS @F9@
+1 NOTE A farmer in the hamlet of La Font. He signed his daughter's birth entry 'Court Louis', and died at 31, days
+2 CONT after his twins were registered.
+1 NOTE Probable · Work: Farmer at La Font, Eygliers (N95)
+1 NOTE Probable · Married: Marie Claire Mathieu, 29 June 1884, Saint-Martin-de-Queyrières (N97)
+1 NOTE Probable · Link: Father of the Joséphine Court born at Eygliers in 1887, who is probably ours (N95)
+1 NOTE Archive id lhcourt · Marenco / Bernis · great-great-grandparent
+0 @I29@ INDI
+1 NAME Marie Claire Mathieu
+2 GIVN Marie Claire
+2 SURN Mathieu
+1 SEX F
+1 BIRT
+2 DATE 12 AUG 1861
+2 PLAC Guillestre and Eygliers, Hautes-Alpes, France
+2 NOTE Probable · 12 August 1861, Saint-Martin-de-Queyrières, between Briançon and Eygliers · source N97
+2 SOUR @S153@
+1 FAMC @F21@
+1 NOTE Link to parents: Probable (drawn dashed on the site)
+1 FAMS @F9@
+1 NOTE Widowed at 29 with a small girl left of five children. She may be the Claire Mathieu who sailed to New York in
+2 CONT 1892; nothing is known of her after that.
+1 NOTE Probable · Work: Farmer (N95)
+1 NOTE Probable · Widowed: At 29, in May 1891. Two of her babies died that August. Joséphine was then her only living
+2 CONT child (N97)
+1 NOTE Possible · After 1891: Not in the 1896 census index for the department. She may be the Claire Mathieu, 31, who
+2 CONT sailed to New York with a little Joséphine in September 1892. No trace found after that (N96, N99)
+1 NOTE Archive id mcmath · Marenco / Bernis · great-great-grandparent
+0 @I30@ INDI
+1 NAME Jean-Baptiste Hourcade
+2 GIVN Jean-Baptiste
+2 SURN Hourcade
+1 SEX M
+1 FAMC @F22@
+1 NOTE Link to parents: Probable (drawn dashed on the site)
+1 FAMS @F11@
+1 NOTE Probable · Link: Father of Clothilde, Jeanne Eugénie and Marie Thérèse in the Buzy register (S48, N33, F14)
+1 NOTE Probable · Married: Marie Paris, 27 May 1870, Buzy, aged 27 (N34)
+1 NOTE Probable · Work: Day laborer in 1870; village constable (garde champêtre) by 1879 (N34, F14)
+1 NOTE Archive id jbh · Casaucau / Hourcade · great-great-grandparent
+0 @I31@ INDI
+1 NAME Marie Paris
+2 GIVN Marie
+2 SURN Paris
+1 SEX F
+1 FAMC @F23@
+1 NOTE Link to parents: Probable (drawn dashed on the site)
+1 FAMS @F11@
+1 NOTE Note: Her mother's name has not been found; her father is Valentin Paris (Probable).
+1 NOTE Probable · Link: Mother of Clothilde, Jeanne Eugénie and Marie Thérèse in the Buzy register (S48, N33, F14)
+1 NOTE Probable · Work: Farmer, aged 23 when she married (N34)
+1 NOTE Archive id paris · Casaucau / Hourcade · great-great-grandparent
+0 @I32@ INDI
+1 NAME André Casaucau
+2 GIVN André
+2 SURN Casaucau
+1 SEX M
+1 BIRT
+2 DATE 1 OCT 1813
+2 PLAC Buzy, Béarn, France
+2 NOTE Confirmed · 1 October 1813, Buzy · source N25, F14
+2 SOUR @S81@
+2 SOUR @S56@
+1 DEAT
+2 DATE 15 JAN 1879
+2 NOTE Probable · 15 January 1879, at home in Buzy, aged 65. His sons Barthélemy and Damien reported it · source N26
+2 SOUR @S82@
+1 FAMC @F24@
+1 FAMS @F18@
+1 NOTE Confirmed · Work: Farmer (N25, N26)
+1 NOTE Confirmed · Married: Marie Davancaze, 23 February 1837, Buzy (N25, S50, S51)
+1 NOTE Probable · Children: Barthélemy, about 1839; Damien, 1842; Romain, 1859 (S51, N26, N27)
+1 NOTE Archive id andre · Casaucau / Hourcade · great-great-great-grandparent
+0 @I33@ INDI
+1 NAME Marie Davancaze
+2 GIVN Marie
+2 SURN Davancaze
+1 SEX F
+1 BIRT
+2 DATE 24 AUG 1817
+2 NOTE Confirmed · 24 August 1817, Buzy · source N25, F14
+2 SOUR @S81@
+2 SOUR @S56@
+1 FAMC @F25@
+1 FAMS @F18@
+1 NOTE Possible · Also written: Dabancaze; Davancase; Dabacase
+1 NOTE Confirmed · Married: André Casaucau, 23 February 1837, aged 19 (N25, S50, S51)
+1 NOTE Probable · Living: Still alive at 61, when her husband died (N26)
+1 NOTE Archive id davan · Casaucau / Hourcade · great-great-great-grandparent
+0 @I34@ INDI
+1 NAME Pierre Bignes
+2 GIVN Pierre
+2 SURN Bignes
+1 SEX M
+1 DEAT
+2 DATE (In Buzy, before October 1867)
+2 NOTE Probable · In Buzy, before October 1867 · source S49
+2 SOUR @S37@
+1 FAMS @F19@
+1 NOTE Confirmed · Link: Named as Anne’s late father when she married (S48, S49, F14)
+1 NOTE Archive id pbig · Casaucau / Hourcade · great-great-great-grandparent
+0 @I35@ INDI
+1 NAME Geneviève Bachoc-Limoges
+2 GIVN Geneviève
+2 SURN Bachoc-Limoges
+1 SEX F
+1 FAMS @F19@
+1 NOTE Confirmed · Link: Anne’s mother, present at the wedding, aged 48. The first half of the surname is hard to
+2 CONT read; another reading is Bacher (S48, S49, F14)
+1 NOTE Archive id limo · Casaucau / Hourcade · great-great-great-grandparent
+0 @I36@ INDI
+1 NAME Jacques Louis Court
+2 GIVN Jacques Louis
+2 SURN Court
+1 SEX M
+1 FAMS @F20@
+1 NOTE Probable · Link: Named as Louis Honoré’s father in 1859, 1884 and 1891 (N97)
+1 NOTE Probable · Lived: Eygliers (N97)
+1 NOTE Archive id jlcourt · Marenco / Bernis · great-great-great-grandparent
+0 @I37@ INDI
+1 NAME Adèle Honorine Blanchard
+2 GIVN Adèle Honorine
+2 SURN Blanchard
+1 SEX F
+1 FAMS @F20@
+1 NOTE Probable · Link: Named as Louis Honoré’s mother in 1859, 1884 and 1891 (N97)
+1 NOTE Archive id ablan · Marenco / Bernis · great-great-great-grandparent
+0 @I38@ INDI
+1 NAME Jean Louis Étienne Mathieu
+2 GIVN Jean Louis Étienne
+2 SURN Mathieu
+1 SEX M
+1 FAMS @F21@
+1 NOTE Probable · Link: Named as Marie Claire’s father in 1861 and 1884 (N97)
+1 NOTE Probable · Lived: Saint-Martin-de-Queyrières (N97)
+1 NOTE Archive id jlmath · Marenco / Bernis · great-great-great-grandparent
+0 @I39@ INDI
+1 NAME Anne Marguerite Daurelle
+2 GIVN Anne Marguerite
+2 SURN Daurelle
+1 SEX F
+1 FAMS @F21@
+1 NOTE Probable · Link: Named as Marie Claire’s mother in 1861 and 1884 (N97)
+1 NOTE Archive id daurelle · Marenco / Bernis · great-great-great-grandparent
+0 @I40@ INDI
+1 NAME Jean Bernis
+2 GIVN Jean
+2 SURN Bernis
+1 SEX M
+1 BIRT
+2 DATE 23 MAR 1837
+2 NOTE Probable · 23 March 1837, Arudy, the next town to Buzy · source N21
+2 SOUR @S77@
+1 FAMC @F26@
+1 NOTE Link to parents: Probable (drawn dashed on the site)
+1 FAMS @F16@
+1 NOTE Probable · Work: Farm worker in 1865, road-mender in 1885 (N20, N21)
+1 NOTE Probable · Married: Marie Carrey, 12 January 1865, Buzy (N21)
+1 NOTE Probable · Children: Jean-Baptiste, 1859, and Joseph, 1864 (N21)
+1 NOTE Probable · Living: At his son’s wedding, January 1885 (N20)
+1 NOTE Archive id jean37 · Marenco / Bernis · great-great-great-grandparent
+0 @I41@ INDI
+1 NAME Marie Carrey
+2 GIVN Marie
+2 SURN Carrey
+1 SEX F
+1 BIRT
+2 DATE 21 AUG 1838
+2 NOTE Probable · 21 August 1838, Buzy · source N21
+2 SOUR @S77@
+1 FAMC @F27@
+1 NOTE Link to parents: Probable (drawn dashed on the site)
+1 FAMS @F16@
+1 NOTE Probable · Work: Spinner (N21)
+1 NOTE Probable · Living: At her son’s wedding, January 1885 (N20)
+1 NOTE Archive id carrey · Marenco / Bernis · great-great-great-grandparent
+0 @I42@ INDI
+1 NAME Jean Lassallette
+2 GIVN Jean
+2 SURN Lassallette
+1 SEX M
+1 FAMS @F17@
+1 NOTE Probable · Work: Joiner in Ogeu, aged 58 in 1885 (N20)
+1 NOTE Archive id jlas · Marenco / Bernis · great-great-great-grandparent
+0 @I43@ INDI
+1 NAME Jeanne Bourdenne
+2 GIVN Jeanne
+2 SURN Bourdenne
+1 SEX F
+1 DEAT
+2 DATE 3 DEC 1881
+2 NOTE Probable · 3 December 1881, Ogeu. The surname is read from handwriting · source N20
+2 SOUR @S76@
+1 FAMS @F17@
+1 NOTE Archive id bourd · Marenco / Bernis · great-great-great-grandparent
+0 @I44@ INDI
+1 NAME Jean Hourcade
+2 GIVN Jean
+2 SURN Hourcade
+1 SEX M
+1 FAMS @F22@
+1 NOTE Probable · Link: Jean-Baptiste’s late father (N34)
+1 NOTE Archive id jeanh · Casaucau / Hourcade · great-great-great-grandparent
+0 @I45@ INDI
+1 NAME Catherine Liets
+2 GIVN Catherine
+2 SURN Liets
+1 SEX F
+1 FAMS @F22@
+1 NOTE Probable · Link: Jean-Baptiste’s mother, at his wedding aged 55 (N34)
+1 NOTE Archive id liets · Casaucau / Hourcade · great-great-great-grandparent
+0 @I46@ INDI
+1 NAME Valentin Paris
+2 GIVN Valentin
+2 SURN Paris
+1 SEX M
+1 FAMS @F23@
+1 NOTE Probable · Link: Marie’s father, a farm worker, at her wedding aged 55. Her mother had died (N34)
+1 NOTE Archive id valentin · Casaucau / Hourcade · great-great-great-grandparent
+0 @I47@ INDI
+1 NAME Simon Carrey
+2 GIVN Simon
+2 SURN Carrey
+1 SEX M
+1 BIRT
+2 DATE 1808
+2 NOTE Possible · Probably the Simon Carrey born in Buzy in 1808 · source N19
+2 SOUR @S75@
+1 FAMS @F27@
+1 NOTE Probable · Work: Sawyer in Buzy, aged 56 in 1865 (N21)
+1 NOTE Archive id scar · Marenco / Bernis · great-great-great-great-grandparent
+0 @I48@ INDI
+1 NAME Marie Prat
+2 GIVN Marie
+2 SURN Prat
+1 SEX F
+1 FAMS @F27@
+1 NOTE Probable · Living: At her daughter’s wedding in 1865, aged 67 (N21)
+1 NOTE Archive id prat · Marenco / Bernis · great-great-great-great-grandparent
+0 @I49@ INDI
+1 NAME Jean-Baptiste Bernis (the elder)
+2 GIVN Jean-Baptiste Bernis (the
+2 SURN elder)
+1 SEX M
+1 FAMC @F28@
+1 NOTE Link to parents: Probable (drawn dashed on the site)
+1 FAMS @F26@
+1 NOTE Probable · Married: Marie-Anne Lasserre-Lousom, 2 December 1820, Buzy, aged 21 (N22)
+1 NOTE Probable · Work: Farmer (N21, N22)
+1 NOTE Probable · Living: At his son’s wedding in 1865, aged 65 (N21)
+1 NOTE Archive id jb99 · Marenco / Bernis · great-great-great-great-grandparent
+0 @I50@ INDI
+1 NAME Marie-Anne Lasserre-Lousom
+2 GIVN Marie-Anne
+2 SURN Lasserre-Lousom
+1 SEX F
+1 FAMS @F26@
+1 NOTE Probable · Married: 2 December 1820, aged 22 (N22)
+1 NOTE Probable · Living: At her son’s wedding in 1865, aged 66 (N21)
+1 NOTE Archive id lasserre · Marenco / Bernis · great-great-great-great-grandparent
+0 @I51@ INDI
+1 NAME Barthélemy Casaucau
+2 GIVN Barthélemy
+2 SURN Casaucau
+1 SEX M
+1 FAMS @F24@
+1 NOTE Confirmed · Link: André’s father, a farmer, present at his wedding (N25, F14)
+1 NOTE Archive id barth · Casaucau / Hourcade · great-great-great-great-grandparent
+0 @I52@ INDI
+1 NAME Jeanne Daurat
+2 GIVN Jeanne
+2 SURN Daurat
+1 SEX F
+1 FAMS @F24@
+1 NOTE Confirmed · Link: André’s mother, present at his wedding (N25, F14)
+1 NOTE Archive id daurat · Casaucau / Hourcade · great-great-great-great-grandparent
+0 @I53@ INDI
+1 NAME Jean Davancaze
+2 GIVN Jean
+2 SURN Davancaze
+1 SEX M
+1 FAMS @F25@
+1 NOTE Probable · Link: Marie’s father, a farmer, present at her wedding (N25)
+1 NOTE Archive id davj · Casaucau / Hourcade · great-great-great-great-grandparent
+0 @I54@ INDI
+1 NAME Marie-Anne Loustaunau
+2 GIVN Marie-Anne
+2 SURN Loustaunau
+1 SEX F
+1 FAMS @F25@
+1 NOTE Probable · Link: Marie’s mother. The surname is read from handwriting; a second reader made it something like
+2 CONT “Bauslanneau” (N25, F14)
+1 NOTE Archive id loust · Casaucau / Hourcade · great-great-great-great-grandparent
+0 @I55@ INDI
+1 NAME Jean Bernis (the elder)
+2 GIVN Jean Bernis (the
+2 SURN elder)
+1 SEX M
+1 FAMC @F29@
+1 NOTE Link to parents: Probable (drawn dashed on the site)
+1 FAMS @F28@
+1 NOTE Probable · Married: Marie Casadebaig, 16 October 1782, Buzy. He signed his name (N23)
+1 NOTE Probable · Living: At his son’s wedding, December 1820 (N22)
+1 NOTE Archive id jean82 · Marenco / Bernis · great-great-great-great-great-grandparent
+0 @I56@ INDI
+1 NAME Marie Casadebaig
+2 GIVN Marie
+2 SURN Casadebaig
+1 SEX F
+1 DEAT
+2 DATE BEF DEC 1820
+2 NOTE Probable · Before December 1820 · source N22
+2 SOUR @S78@
+1 FAMC @F30@
+1 NOTE Link to parents: Probable (drawn dashed on the site)
+1 FAMS @F28@
+1 NOTE Probable · Married: 16 October 1782. She could not write (N23)
+1 NOTE Possible · Perhaps: The Jeanne Marie Casadebaig baptized in Buzy on 12 February 1754, who had the same parents
+2 CONT (N24)
+1 NOTE Archive id casadeb · Marenco / Bernis · great-great-great-great-great-grandparent
+0 @I57@ INDI
+1 NAME Pierre Bernis
+2 GIVN Pierre
+2 SURN Bernis
+1 SEX M
+1 DEAT
+2 DATE BEF OCT 1782
+2 NOTE Probable · Before October 1782 · source N23
+2 SOUR @S79@
+1 FAMS @F29@
+1 NOTE Probable · From: Gan, already living in Buzy (N24)
+1 NOTE Probable · Married: Marie Sarrias, 19 February 1754, Buzy (N24)
+1 NOTE Possible · Earlier: Other Bernises are in the Buzy registers from 1692, but his own roots are in Gan. Look
+2 CONT there next (N19, N24)
+1 NOTE Archive id pierre54 · Marenco / Bernis · great-great-great-great-great-great-grandparent
+0 @I58@ INDI
+1 NAME Marie Sarrias
+2 GIVN Marie
+2 SURN Sarrias
+1 SEX F
+1 FAMS @F29@
+1 NOTE Probable · From: Gan (N24)
+1 NOTE Archive id sarrias · Marenco / Bernis · great-great-great-great-great-great-grandparent
+0 @I59@ INDI
+1 NAME Pierre Casadebaig
+2 GIVN Pierre
+2 SURN Casadebaig
+1 SEX M
+1 FAMS @F30@
+1 NOTE Probable · Link: Marie’s father, who signed at her wedding (N23)
+1 NOTE Archive id pcas · Marenco / Bernis · great-great-great-great-great-great-grandparent
+0 @I60@ INDI
+1 NAME Catherine Meste
+2 GIVN Catherine
+2 SURN Meste
+1 SEX F
+1 FAMS @F30@
+1 NOTE Probable · Link: Marie’s mother (N23, N24)
+1 NOTE Archive id meste · Marenco / Bernis · great-great-great-great-great-great-grandparent
+0 @I61@ INDI
+1 NAME Antone Martin Capote
+2 GIVN Antone Martin
+2 SURN Capote
+1 SEX M
+1 BIRT
+2 DATE 11 DEC 1863
+2 NOTE Probable · 11 December 1863, Portugal; came to America in 1889 · source N61, N77
+2 SOUR @S117@
+2 SOUR @S133@
+1 DEAT
+2 DATE 11 DEC 1928
+2 NOTE Probable · 11 December 1928, his 65th birthday; buried Our Lady of the Pillar, Half Moon Bay, beside Belle ·
+3 CONT source N77
+2 SOUR @S133@
+1 FAMS @F33@
+1 NOTE Belle Serpa's second husband. Born in Portugal, he came in 1889 and married Belle, then a young widow, in
+2 CONT 1895. He died on his 65th birthday and is buried beside her at Our Lady of the Pillar, Half Moon Bay.
+1 NOTE Probable · Married: Isabel “Belle” Serpa, 16 November 1895, Half Moon Bay; also recorded as Antonio Martins
+2 CONT Capote (N39, N40, N43)
+1 NOTE Probable · Children: Antone, Isabelle, Joseph, Alfred, John and Mary Capote (N40, N43)
+1 NOTE Archive id capote · Mathias / Serpa · second husband of Isabel “Belle” Serpa — not a blood ancestor
+0 @I62@ INDI
+1 NAME Joseph Faustino
+2 GIVN Joseph
+2 SURN Faustino
+1 SEX M
+1 BIRT
+2 DATE 1887
+2 NOTE Probable · 1887 · source S36
+2 SOUR @S27@
+1 DEAT
+2 DATE 1920
+2 NOTE Probable · 1920, aged about 33; buried Half Moon Bay · source S36, N1
+2 SOUR @S27@
+2 SOUR @S57@
+1 FAMS @F31@
+1 NOTE Mary Azevedo's first husband. They married in Modesto in 1917; he died in 1920, and Mary later married Manuel
+2 CONT Joe Mathias. He is buried at Half Moon Bay.
+1 NOTE Probable · Married: Mary Azevedo, 17 January 1917, Modesto (N1)
+1 NOTE Probable · Children: Mary Louise Faustino Macedo (1917–2010) and Lena Mae Faustino Green (1919–2002) (F10,
+2 CONT N45, N2)
+1 NOTE Archive id faustino · Azevedo / Bettencourt · first husband of Mary Azevedo — not a blood ancestor
+0 @F1@ FAM
+1 HUSB @I2@
+1 WIFE @I3@
+1 CHIL @I1@
+1 MARR
+2 NOTE Possible · Married — exact date not yet found (about 1945–1950)
+0 @F2@ FAM
+1 HUSB @I4@
+1 WIFE @I5@
+1 CHIL @I2@
+1 MARR
+2 DATE 8 APR 1926
+2 PLAC San Francisco
+2 NOTE Probable · Married 8 April 1926, San Francisco
+0 @F3@ FAM
+1 HUSB @I6@
+1 WIFE @I7@
+1 CHIL @I3@
+1 MARR
+2 DATE 1921
+2 NOTE Probable · Married 1921 — Probable; record not found
+0 @F4@ FAM
+1 HUSB @I9@
+1 WIFE @I10@
+1 CHIL @I4@
+1 MARR
+2 DATE 14 JUN 1905
+2 PLAC San Francisco
+2 NOTE Confirmed · Married 14 June 1905, San Francisco
+0 @F5@ FAM
+1 HUSB @I11@
+1 WIFE @I12@
+1 CHIL @I5@
+1 MARR
+2 DATE 1901
+2 NOTE Possible · Married 1901? — Possible only
+0 @F6@ FAM
+1 HUSB @I13@
+1 WIFE @I14@
+1 CHIL @I6@
+1 MARR
+2 DATE 1891
+2 NOTE Probable · Married 1891 — Probable
+0 @F7@ FAM
+1 HUSB @I15@
+1 WIFE @I16@
+1 CHIL @I7@
+1 MARR
+2 NOTE  · Married — date not recorded in the archive
+0 @F8@ FAM
+1 HUSB @I17@
+1 WIFE @I18@
+1 CHIL @I9@
+1 MARR
+2 DATE 28 JAN 1885
+2 PLAC Buzy
+2 NOTE Confirmed · Married 28 January 1885, Buzy
+0 @F9@ FAM
+1 HUSB @I28@
+1 WIFE @I29@
+1 CHIL @I10@
+1 MARR
+2 DATE 29 JUN 1884
+2 PLAC Saint-Martin-de-Queyrières
+2 NOTE Probable · Married 29 June 1884, Saint-Martin-de-Queyrières
+0 @F10@ FAM
+1 HUSB @I19@
+1 WIFE @I20@
+1 CHIL @I11@
+1 MARR
+2 DATE 22 OCT 1867
+2 PLAC Buzy
+2 NOTE Confirmed · Married 22 October 1867, Buzy
+0 @F11@ FAM
+1 HUSB @I30@
+1 WIFE @I31@
+1 CHIL @I12@
+1 MARR
+2 DATE 27 MAY 1870
+2 PLAC Buzy
+2 NOTE Probable · Married 27 May 1870, Buzy
+0 @F12@ FAM
+1 HUSB @I21@
+1 WIFE @I22@
+1 CHIL @I13@
+1 MARR
+2 NOTE  · Married — date not recorded in the archive
+0 @F13@ FAM
+1 HUSB @I23@
+1 WIFE @I24@
+1 CHIL @I14@
+1 MARR
+2 NOTE  · Married — date not recorded in the archive
+0 @F14@ FAM
+1 HUSB @I25@
+1 WIFE @I26@
+1 CHIL @I15@
+1 MARR
+2 NOTE  · Married — date not recorded in the archive
+0 @F15@ FAM
+1 WIFE @I27@
+1 CHIL @I16@
+0 @F16@ FAM
+1 HUSB @I40@
+1 WIFE @I41@
+1 CHIL @I17@
+1 MARR
+2 DATE 12 JAN 1865
+2 PLAC Buzy
+2 NOTE Probable · Married 12 January 1865, Buzy
+0 @F17@ FAM
+1 HUSB @I42@
+1 WIFE @I43@
+1 CHIL @I18@
+1 MARR
+2 NOTE  · Married — date not recorded in the archive
+0 @F18@ FAM
+1 HUSB @I32@
+1 WIFE @I33@
+1 CHIL @I19@
+1 MARR
+2 DATE 23 FEB 1837
+2 PLAC Buzy
+2 NOTE Confirmed · Married 23 February 1837, Buzy
+0 @F19@ FAM
+1 HUSB @I34@
+1 WIFE @I35@
+1 CHIL @I20@
+1 MARR
+2 NOTE  · Married — date not recorded in the archive
+0 @F20@ FAM
+1 HUSB @I36@
+1 WIFE @I37@
+1 CHIL @I28@
+1 MARR
+2 NOTE  · Married — date not recorded in the archive
+0 @F21@ FAM
+1 HUSB @I38@
+1 WIFE @I39@
+1 CHIL @I29@
+1 MARR
+2 NOTE  · Married — date not recorded in the archive
+0 @F22@ FAM
+1 HUSB @I44@
+1 WIFE @I45@
+1 CHIL @I30@
+1 MARR
+2 NOTE  · Married — date not recorded in the archive
+0 @F23@ FAM
+1 HUSB @I46@
+1 CHIL @I31@
+0 @F24@ FAM
+1 HUSB @I51@
+1 WIFE @I52@
+1 CHIL @I32@
+1 MARR
+2 NOTE  · Married — date not recorded in the archive
+0 @F25@ FAM
+1 HUSB @I53@
+1 WIFE @I54@
+1 CHIL @I33@
+1 MARR
+2 NOTE  · Married — date not recorded in the archive
+0 @F26@ FAM
+1 HUSB @I49@
+1 WIFE @I50@
+1 CHIL @I40@
+1 MARR
+2 DATE 2 DEC 1820
+2 PLAC Buzy
+2 NOTE Probable · Married 2 December 1820, Buzy
+0 @F27@ FAM
+1 HUSB @I47@
+1 WIFE @I48@
+1 CHIL @I41@
+1 MARR
+2 NOTE  · Married — date not recorded in the archive
+0 @F28@ FAM
+1 HUSB @I55@
+1 WIFE @I56@
+1 CHIL @I49@
+1 MARR
+2 DATE 16 OCT 1782
+2 PLAC Buzy
+2 NOTE Probable · Married 16 October 1782, Buzy
+0 @F29@ FAM
+1 HUSB @I57@
+1 WIFE @I58@
+1 CHIL @I55@
+1 MARR
+2 DATE 19 FEB 1754
+2 PLAC Buzy
+2 NOTE Probable · Married 19 February 1754, Buzy
+0 @F30@ FAM
+1 HUSB @I59@
+1 WIFE @I60@
+1 CHIL @I56@
+1 MARR
+2 NOTE  · Married — date not recorded in the archive
+0 @F31@ FAM
+1 HUSB @I62@
+1 WIFE @I7@
+1 MARR
+2 DATE 17 JAN 1917
+2 PLAC Modesto
+2 NOTE Probable · Married 17 January 1917, Modesto
+0 @F32@ FAM
+1 HUSB @I8@
+1 WIFE @I10@
+1 MARR
+2 DATE 19 JUL 1911
+2 PLAC San Francisco
+2 NOTE Confirmed · Married 19 July 1911, San Francisco
+0 @F33@ FAM
+1 HUSB @I61@
+1 WIFE @I14@
+1 MARR
+2 DATE 16 NOV 1895
+2 PLAC Half Moon Bay
+2 NOTE Probable · Married 16 November 1895, Half Moon Bay
+0 @S1@ SOUR
+1 TITL Family-held certificate
+1 NOTE Family source (earlier handoff)
+0 @S2@ SOUR
+1 TITL California Birth Index
+1 NOTE Family source (earlier handoff)
+0 @S3@ SOUR
+1 TITL California Birth Index
+1 NOTE Family source (earlier handoff)
+0 @S4@ SOUR
+1 TITL California Birth Index
+1 NOTE Family source (earlier handoff)
+0 @S5@ SOUR
+1 TITL Social Security records
+1 NOTE Family source (earlier handoff)
+0 @S6@ SOUR
+1 TITL Social Security records
+1 NOTE Family source (earlier handoff)
+0 @S7@ SOUR
+1 TITL Family obituaries
+1 NOTE Family source (earlier handoff)
+0 @S8@ SOUR
+1 TITL Family obituaries
+1 NOTE Family source (earlier handoff)
+0 @S9@ SOUR
+1 TITL Find a Grave, Alta Mesa
+1 NOTE Family source (earlier handoff)
+0 @S10@ SOUR
+1 TITL Censuses, 1920 to 1950
+1 NOTE Family source (earlier handoff)
+0 @S11@ SOUR
+1 TITL Censuses, 1920 to 1950
+1 NOTE Family source (earlier handoff)
+0 @S12@ SOUR
+1 TITL Censuses, 1920 to 1950
+1 NOTE Family source (earlier handoff)
+0 @S13@ SOUR
+1 TITL Censuses, 1920 to 1950
+1 NOTE Family source (earlier handoff)
+0 @S14@ SOUR
+1 TITL Censuses, 1920 to 1950
+1 NOTE Family source (earlier handoff)
+0 @S15@ SOUR
+1 TITL Censuses, 1920 to 1950
+1 NOTE Family source (earlier handoff)
+0 @S16@ SOUR
+1 TITL Censuses, 1920 to 1950
+1 NOTE Family source (earlier handoff)
+0 @S17@ SOUR
+1 TITL San Francisco marriage index, 1926
+1 NOTE Family source (earlier handoff)
+0 @S18@ SOUR
+1 TITL San Francisco marriage index, 1926
+1 NOTE Family source (earlier handoff)
+0 @S19@ SOUR
+1 TITL California Death Index
+1 NOTE Family source (earlier handoff)
+0 @S20@ SOUR
+1 TITL California Death Index
+1 NOTE Family source (earlier handoff)
+0 @S21@ SOUR
+1 TITL California Death Index
+1 NOTE Family source (earlier handoff)
+0 @S22@ SOUR
+1 TITL California Death Index
+1 NOTE Family source (earlier handoff)
+0 @S23@ SOUR
+1 TITL California Death Index
+1 NOTE Family source (earlier handoff)
+0 @S24@ SOUR
+1 TITL 1940 draft card, John Charles Marenco
+1 NOTE Family source (earlier handoff)
+0 @S25@ SOUR
+1 TITL 1940 draft card, John Charles Marenco
+1 NOTE Family source (earlier handoff)
+0 @S26@ SOUR
+1 TITL 1910 census, “Manuel Matthewson”
+1 NOTE Family source (earlier handoff)
+0 @S27@ SOUR
+1 TITL Stanislaus County marriage index, 1917
+1 NOTE Family source (earlier handoff)
+0 @S28@ SOUR
+1 TITL Family statements
+1 NOTE Family source (earlier handoff)
+0 @S29@ SOUR
+1 TITL Family statements
+1 NOTE Family source (earlier handoff)
+0 @S30@ SOUR
+1 TITL Family statements
+1 NOTE Family source (earlier handoff)
+0 @S31@ SOUR
+1 TITL Compiled Ancestry trees, Mathias
+1 NOTE Family source (earlier handoff)
+0 @S32@ SOUR
+1 TITL Compiled Ancestry trees, Mathias
+1 NOTE Family source (earlier handoff)
+0 @S33@ SOUR
+1 TITL Santa Clara Mission Cemetery transcription
+1 NOTE Family source (earlier handoff)
+0 @S34@ SOUR
+1 TITL 1920 census, Ceres
+1 NOTE Family source (earlier handoff)
+0 @S35@ SOUR
+1 TITL Family chart, December 2026 (compiled, no citations)
+1 NOTE Family source (earlier handoff)
+0 @S36@ SOUR
+1 TITL Buzy civil registers, volunteer transcriptions on Geneoweb
+1 NOTE Family source (earlier handoff)
+0 @S37@ SOUR
+1 TITL Buzy civil registers, volunteer transcriptions on Geneoweb
+1 NOTE Family source (earlier handoff)
+0 @S38@ SOUR
+1 TITL Buzy civil registers, volunteer transcriptions on Geneoweb
+1 NOTE Family source (earlier handoff)
+0 @S39@ SOUR
+1 TITL Buzy civil registers, volunteer transcriptions on Geneoweb
+1 NOTE Family source (earlier handoff)
+0 @S40@ SOUR
+1 TITL Sawyer, History of Santa Clara County, 1922
+1 NOTE Family source (earlier handoff)
+0 @S41@ SOUR
+1 TITL Find a Grave listings
+1 NOTE Family source (earlier handoff)
+0 @S42@ SOUR
+1 TITL Find a Grave listings
+1 NOTE Family source (earlier handoff)
+0 @S43@ SOUR
+1 TITL Army Separation Qualification Record, John M Marenco, family-held
+1 NOTE Family-held paper
+0 @S44@ SOUR
+1 TITL Family photograph (photocopy)
+1 NOTE Family-held paper
+0 @S45@ SOUR
+1 TITL Family portrait and the family’s account of the adoption
+1 NOTE Family-held paper
+0 @S46@ SOUR
+1 TITL Casaucau family portrait, with names on the back
+1 NOTE Family-held paper
+0 @S47@ SOUR
+1 TITL Bread wagon photograph, identified by the family
+1 NOTE Family-held paper
+0 @S48@ SOUR
+1 TITL Printed Ancestry family tree, compiled, no citations
+1 NOTE Family-held paper
+0 @S49@ SOUR
+1 TITL Typed family note with the adoption record details, scanned 2009
+1 NOTE Family-held paper
+0 @S50@ SOUR
+1 TITL Letters of Michel Casaucau, 1933–1936, and cards from Bedous, 1939–1940; family copies
+1 NOTE Family-held paper
+0 @S51@ SOUR
+1 TITL Daily Palo Alto Times, 26 August 1959, page 4, family clipping
+1 NOTE Family-held paper
+0 @S52@ SOUR
+1 TITL Mary Louise Macedo obituary, fuller version, family copy
+1 NOTE Family-held paper
+0 @S53@ SOUR
+1 TITL PG&E letter of commendation, 6 December 1982, family-held
+1 NOTE Family-held paper
+0 @S54@ SOUR
+1 TITL Two family photographs of the house at 982 Wright Avenue
+1 NOTE Family-held paper
+0 @S55@ SOUR
+1 TITL Family group photograph, identified by the family
+1 NOTE Family-held paper
+0 @S56@ SOUR
+1 TITL Scans of five Buzy register entries (1837, 1867, 1876, 1879 and 1908), saved in the family archive and read for the family on 25 December 2026
+1 NOTE Family-held paper
+0 @S57@ SOUR
+1 TITL Our Lady of the Pillar Cemetery, Interment.net
+1 NOTE Online or record find
+1 NOTE https://www.interment.net/data/us/ca/sanmateo/pillar/index.htm
+0 @S58@ SOUR
+1 TITL Mary Louise Macedo obituary, Turlock Journal, 2010
+1 NOTE Online or record find
+1 NOTE https://www.turlockjournal.com/obits/mary-louise-macedo/
+0 @S59@ SOUR
+1 TITL Azores GenWeb queries, 2006 (read as a search extract)
+1 NOTE Online or record find
+1 NOTE https://sites.rootsweb.com/~azrwgw/queries-index/queries-2006.html
+0 @S60@ SOUR
+1 TITL Ancestry index, Joseph Capote (read as a search extract)
+1 NOTE Online or record find
+1 NOTE https://www.ancestry.com/genealogy/records/results?firstName=joseph&lastName=capote
+0 @S61@ SOUR
+1 TITL Buziet name list, GeneaFrance (read as a search extract)
+1 NOTE Online or record find
+1 NOTE https://geneafrance.com/?i=64156
+0 @S62@ SOUR
+1 TITL Buzy war memorial, town website
+1 NOTE Online or record find
+1 NOTE https://buzy.fr/monument-aux-morts-de-buzy/
+0 @S63@ SOUR
+1 TITL San Francisco directory, 1918, court listings
+1 NOTE Online or record find
+1 NOTE https://www.library.sfgenealogy.org/directory/san-francisco-county-directory/1918/1918_12.pdf
+0 @S64@ SOUR
+1 TITL Portrait of Judge Graham, Calisphere
+1 NOTE Online or record find
+1 NOTE https://calisphere.org/item/9fe50f458faf9977e2d93e387ddc16d0/
+0 @S65@ SOUR
+1 TITL Mayfield, California, Wikipedia
+1 NOTE Online or record find
+1 NOTE https://en.wikipedia.org/wiki/Mayfield,_California
+0 @S66@ SOUR
+1 TITL How Stanford shaped Palo Alto, KQED
+1 NOTE Online or record find
+1 NOTE https://www.kqed.org/news/11735298/how-stanfords-desire-for-a-booze-free-town-gave-birth-to-palo-alto
+0 @S67@ SOUR
+1 TITL Palo Alto at 125, Stanford Daily
+1 NOTE Online or record find
+1 NOTE https://stanforddaily.com/2019/04/25/palo-alto-commemorates-its-125th-anniversary/
+0 @S68@ SOUR
+1 TITL Palo Alto history feature, Palo Alto Online
+1 NOTE Online or record find
+1 NOTE https://www.paloaltoonline.com/news/2013/11/29/todays-news-tomorrows-history/
+0 @S69@ SOUR
+1 TITL The Mayfield cannery, Palo Alto Historical Association
+1 NOTE Online or record find
+1 NOTE http://pahistory.org/talltree/TT-2023-12.pdf
+0 @S70@ SOUR
+1 TITL Army enlistment records, National Archives (search “Marenco”)
+1 NOTE Online or record find
+1 NOTE https://aad.archives.gov/aad/series-description.jsp?s=3360
+0 @S71@ SOUR
+1 TITL Camp Beale, California Military Museum
+1 NOTE Online or record find
+1 NOTE https://www.militarymuseum.org/Beale.html
+0 @S72@ SOUR
+1 TITL Bedous name list, GeneaFrance (read as a search extract)
+1 NOTE Online or record find
+1 NOTE https://geneafrance.com/?i=64104
+0 @S73@ SOUR
+1 TITL IBM laboratory, Bailey Avenue, University of Washington
+1 NOTE Online or record find
+1 NOTE https://pcad.lib.washington.edu/building/12788
+0 @S74@ SOUR
+1 TITL Mountain View timeline, Mountain View Historical Association
+1 NOTE Online or record find
+1 NOTE https://www.mountainviewhistorical.org/mountain-view-history-timeline/
+0 @S75@ SOUR
+1 TITL Buzy register index, Bernis and Carrey births, including 1 November 1886
+1 NOTE Online or record find
+1 NOTE https://geneoweb.fr/actes/acte_naiss.php?xid=602957&xct=5589
+0 @S76@ SOUR
+1 TITL Buzy marriage, 28 January 1885
+1 NOTE Online or record find
+1 NOTE https://earchives.le64.fr/archives-en-ligne/ark:/81221/r19621zzcq65sk/f609
+0 @S77@ SOUR
+1 TITL Buzy marriage, 12 January 1865
+1 NOTE Online or record find
+1 NOTE https://earchives.le64.fr/archives-en-ligne/ark:/81221/r19621zzcq65sk/f472
+0 @S78@ SOUR
+1 TITL Buzy marriage, 2 December 1820
+1 NOTE Online or record find
+1 NOTE https://earchives.le64.fr/archives-en-ligne/ark:/81221/r19621zzcq65sk/f188
+0 @S79@ SOUR
+1 TITL Buzy marriage, 16 October 1782
+1 NOTE Online or record find
+1 NOTE https://earchives.le64.fr/archives-en-ligne/ark:/81221/r19620z3vpn4hk/f516
+0 @S80@ SOUR
+1 TITL Buzy marriage, 19 February 1754
+1 NOTE Online or record find
+1 NOTE https://earchives.le64.fr/archives-en-ligne/ark:/81221/r19619z2sb00gk/f815
+0 @S81@ SOUR
+1 TITL Buzy marriage, 23 February 1837
+1 NOTE Online or record find
+1 NOTE https://earchives.le64.fr/archives-en-ligne/ark:/81221/r19621zzcq65sk/f299
+0 @S82@ SOUR
+1 TITL Buzy death, 15 January 1879
+1 NOTE Online or record find
+1 NOTE https://earchives.le64.fr/archives-en-ligne/ark:/81221/r19621zzcq65sk/f1245
+0 @S83@ SOUR
+1 TITL Buzy birth, 25 February 1859
+1 NOTE Online or record find
+1 NOTE https://geneoweb.fr/actes/acte_naiss.php?xid=568475&xct=6230
+0 @S84@ SOUR
+1 TITL The Pontacq family of Buzy and San Francisco
+1 NOTE Online or record find
+1 NOTE https://www.emigration64.org/2012/02/pontacq-maximien/
+0 @S85@ SOUR
+1 TITL French national library, the French in the Gold Rush
+1 NOTE Online or record find
+1 NOTE https://heritage.bnf.fr/france-ameriques/en/french-during-gold-rush-california-1848-1856
+0 @S86@ SOUR
+1 TITL Buzy death, 8 August 1887
+1 NOTE Online or record find
+1 NOTE https://geneoweb.fr/actes/acte_deces.php?xid=484092&xct=5589
+0 @S87@ SOUR
+1 TITL Passenger list, Marseille, New Orleans, 1891
+1 NOTE Online or record find
+1 NOTE https://www.statueofliberty.org/arrival-details/?id=QKNP-5X7W
+0 @S88@ SOUR
+1 TITL Passenger list, La Champagne, New York, 1897
+1 NOTE Online or record find
+1 NOTE https://www.statueofliberty.org/arrival-details/?id=JX4D-J57
+0 @S89@ SOUR
+1 TITL Buzy birth, 31 January 1872
+1 NOTE Online or record find
+1 NOTE https://geneoweb.fr/actes/acte_naiss.php?xid=568921&xct=5550
+0 @S90@ SOUR
+1 TITL Buzy marriage, 27 May 1870
+1 NOTE Online or record find
+1 NOTE https://earchives.le64.fr/archives-en-ligne/ark:/81221/r19621zzcq65sk/f505
+0 @S91@ SOUR
+1 TITL Engraving of La Champagne, from Louis Figuier, after 1887
+1 NOTE Online or record find
+1 NOTE https://www.oldbookillustrations.com/illustrations/ss-la-champagne/
+0 @S92@ SOUR
+1 TITL Papers on the Le Havre to New Orleans steamship company
+1 NOTE Online or record find
+1 NOTE https://entreprises-coloniales.fr/empire/Transports_a_vapeur_francais.pdf
+0 @S93@ SOUR
+1 TITL San Francisco directory, 1918, page 1101
+1 NOTE Online or record find
+1 NOTE https://archive.org/details/crockerlangleysa1918sanfrich/page/n1030/mode/1up
+0 @S94@ SOUR
+1 TITL Passenger list, Montevideo, New York, 1904
+1 NOTE Online or record find
+1 NOTE https://www.statueofliberty.org/arrival-details/?id=JNSG-9X9
+0 @S95@ SOUR
+1 TITL San Mateo County marriage index, 1853–1948, San Mateo County Genealogical Society
+1 NOTE Online or record find
+1 NOTE https://www.cagenweb.org/sanmateo/Marriage%20Index_smcgs.pdf
+0 @S96@ SOUR
+1 TITL Ancestry tree page, Isabelle Capote (read as a search extract)
+1 NOTE Online or record find
+1 NOTE https://www.ancestry.com/genealogy/records/isabelle-capote-24-2stvtn
+0 @S97@ SOUR
+1 TITL Santa Clara Mission Cemetery headstone notes, 2003, USGenWeb (read as a search extract)
+1 NOTE Online or record find
+1 NOTE http://www.usgwarchives.net/ca/santaclara/other/santaclara-notes-HQ.htm
+0 @S98@ SOUR
+1 TITL Daily Palo Alto Times, 20 April 1917, page 1, read from the family’s copy
+1 NOTE Online or record find
+1 NOTE https://paloaltocitylibrary.contentdm.oclc.org/digital/collection/p16815coll2/id/41840
+0 @S99@ SOUR
+1 TITL Isabel “Belle” Serpa Capote
+1 NOTE Online or record find
+1 NOTE https://www.findagrave.com/memorial/259399675/isabel-capote
+0 @S100@ SOUR
+1 TITL Manuel Joseph Mathias
+1 NOTE Online or record find
+1 NOTE https://www.findagrave.com/memorial/259397324/manuel-joseph-mathias
+0 @S101@ SOUR
+1 TITL Mary Azevedo Faustino Mathias
+1 NOTE Online or record find
+1 NOTE https://www.findagrave.com/memorial/251027530/mary-faustino_mathias
+0 @S102@ SOUR
+1 TITL Casaucau at Alta Mesa: Marianna, Jack, Jackie
+1 NOTE Online or record find
+1 NOTE https://www.findagrave.com/memorial/188718972/marianna-casaucau
+0 @S103@ SOUR
+1 TITL Edward Mathias and Manuel Jacinto Mathias
+1 NOTE Online or record find
+1 NOTE https://www.findagrave.com/memorial/42064528/edward-mathias
+0 @S104@ SOUR
+1 TITL John M Marenco, with his obituary
+1 NOTE Online or record find
+1 NOTE https://www.findagrave.com/memorial/251843390/john-m-marenco
+0 @S105@ SOUR
+1 TITL San Francisco directories: 1911, 1912, 1913, 1915, 1919, 1922
+1 NOTE Online or record find
+1 NOTE https://archive.org/details/crockerlangleysa1911sanfrich?q=Marenco
+0 @S106@ SOUR
+1 TITL 1906 fire and aftermath, FoundSF
+1 NOTE Online or record find
+1 NOTE https://foundsf.org/1906_FIRE_AND_AFTERMATH
+0 @S107@ SOUR
+1 TITL San Francisco marriage, 19 July 1911
+1 NOTE Online or record find
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:QL4B-HD72
+0 @S108@ SOUR
+1 TITL First World War draft card, Paul Marenco
+1 NOTE Online or record find
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:KZK3-J6V
+0 @S109@ SOUR
+1 TITL California Death Index, Paul Marenco, 1959
+1 NOTE Online or record find
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:VPWL-41Q
+0 @S110@ SOUR
+1 TITL California Death Index, Lucie Marie Morenco, 1956
+1 NOTE Online or record find
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:VPW7-RM8
+0 @S111@ SOUR
+1 TITL California Death Index, Eugenie Casaucau, 1928
+1 NOTE Online or record find
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:QK91-ZTD5
+0 @S112@ SOUR
+1 TITL California Death Index, infant John Marenco, 1927
+1 NOTE Online or record find
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:QKSM-M9DX
+0 @S113@ SOUR
+1 TITL Funeral record, Marie Bernis, 1916
+1 NOTE Online or record find
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:JNV8-YYS
+0 @S114@ SOUR
+1 TITL Funeral record, John Baptist Bernis, 1906
+1 NOTE Online or record find
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:JNJV-B36
+0 @S115@ SOUR
+1 TITL California Death Index, Isabel Capote, 1955
+1 NOTE Online or record find
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:VGR3-4RS
+0 @S116@ SOUR
+1 TITL Census, 1880, Joseph K. Serpa
+1 NOTE Online or record find
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:M6PJ-SFP
+0 @S117@ SOUR
+1 TITL Census, 1900, Antone Martin
+1 NOTE Online or record find
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:M9GX-YWM
+0 @S118@ SOUR
+1 TITL First World War draft card, Manuel Egnacio Azevedo
+1 NOTE Online or record find
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:KZK4-2CT
+0 @S119@ SOUR
+1 TITL Census, 1930, Manuel E Azevedo
+1 NOTE Online or record find
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:XCJ7-K55
+0 @S120@ SOUR
+1 TITL California Death Index, Manuel E Azevedo, 1939
+1 NOTE Online or record find
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:QKSM-G1JZ
+0 @S121@ SOUR
+1 TITL Buzy birth, Pierre Bernis, 25 June 1877
+1 NOTE Online or record find
+1 NOTE https://geneoweb.fr/actes/acte_naiss.php?xid=602572&xct=6003
+0 @S122@ SOUR
+1 TITL San Francisco directory, 1915, secret societies
+1 NOTE Online or record find
+1 NOTE https://www.library.sfgenealogy.org/directory/san-francisco-county-directory/1915/1915_45.pdf
+0 @S123@ SOUR
+1 TITL Death notice of Josephine Bernis Marenco, San Francisco Chronicle, 24 July 1922. Index only; the notice itself has not been read
+1 NOTE Online or record find
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:Q596-TZ6L
+0 @S124@ SOUR
+1 TITL Census page, 10 June 1880, Township 4, San Mateo County
+1 NOTE Online or record find
+1 NOTE https://www.familysearch.org/ark:/61903/3:1:33SQ-GYY8-3K71
+0 @S125@ SOUR
+1 TITL Court families of Guillestre and Eygliers, Geneanet, seen in search results only
+1 NOTE Online or record find
+1 NOTE https://en.geneanet.org/fonds/individus/?go=1&nom=COURT&place__0__=Guillestre%2C+05065&size=50
+0 @S126@ SOUR
+1 TITL Guillestre records, Geneawiki
+1 NOTE Online or record find
+1 NOTE https://fr.geneawiki.com/wiki/05065_-_Guillestre
+0 @S127@ SOUR
+1 TITL Annick Foucrier, French immigrants to the United States, 1870 to 1914
+1 NOTE Online or record find
+1 NOTE https://journals.openedition.org/eccs/2207
+0 @S128@ SOUR
+1 TITL San Francisco directory, 1905, Bernis entries, computer-read text
+1 NOTE Online or record find
+1 NOTE https://ldsgenealogy.com/CA/books/Crocker-Langley-San-Francisco-directory-for-the-year-commencing-1905-part-47.htm
+0 @S129@ SOUR
+1 TITL California Birth Index, John Marenco, 1926
+1 NOTE Online or record find
+1 NOTE https://www.californiabirthindex.org/birth/john_marenco_born_1926_1048335
+0 @S130@ SOUR
+1 TITL Santa Clara County telephone books, 1929 to 1936, read by a second researcher; not yet checked against the pages
+1 NOTE Online or record find
+1 NOTE https://www.loc.gov/item/usteledirec03609/
+0 @S131@ SOUR
+1 TITL 1950 census, enumeration district 43-25, sheet 31
+1 NOTE Online or record find
+1 NOTE https://1950census.archives.gov/
+0 @S132@ SOUR
+1 TITL Castro Street, 1927
+1 NOTE Online or record find
+1 NOTE https://archive.org/details/cmv_000910
+0 @S133@ SOUR
+1 TITL Our Lady of the Pillar, cemetery office records
+1 NOTE Online or record find
+1 NOTE https://www.interment.net/united-states/california/san-mateo-county/half-moon-bay/our-lady-of-the-pillar-cemetery/transcription/2189.php?page=3
+0 @S134@ SOUR
+1 TITL Louisa Serpa on a FamilySearch tree, with her parents and six brothers and sisters. Compiled by volunteers. Belle is profile LLHW-SV9
+1 NOTE Online or record find
+1 NOTE https://ancestors.familysearch.org/en/K6SQ-1QN/louisa-serpa-1876-1959
+0 @S135@ SOUR
+1 TITL Death of Marian Fortado, Reedley, 24 July 1940
+1 NOTE Online or record find
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:HGZN-LTT2
+0 @S136@ SOUR
+1 TITL Census, 1920, Paul Marengo household, San Francisco, and Rosalie’s Social Security record
+1 NOTE Online or record find
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:MH49-XGN
+0 @S137@ SOUR
+1 TITL California Birth Index: Rosalie Marenco, 1921, and Peter L. Marenco, 1920
+1 NOTE Online or record find
+1 NOTE https://www.californiabirthindex.org/birth/rosalie_marenco_born_1921_646914
+0 @S138@ SOUR
+1 TITL California Death Index, Paul P. Marenco, 1974
+1 NOTE Online or record find
+1 NOTE https://californiadeathrecords.com/lastname/marenco/paul
+0 @S139@ SOUR
+1 TITL Mortuary index, San Mateo County Genealogical Society, page 143: Josephine Marenco, 22 July 1922, France, 35, Mountain View CA, Italian, book 5, page 354. Index only; the book itself has not been read
+1 NOTE Online or record find
+1 NOTE https://www.cagenweb.org/sanmateo/Mortuary%20File_smcgs.pdf#page=143
+0 @S140@ SOUR
+1 TITL Guillestre, ten-year index of births, 1883 to 1892, Hautes-Alpes archives, 6 M 445/9, letter C, read on 26 December 2026. The yearly registers of Guillestre and Eygliers for 1886 and 1887 (2 E 69/16/1 and 2 E 56/10/3) were searched by a research helper, and not checked again for this page. That search missed the birth at N95
+1 NOTE Online or record find
+1 NOTE https://archives.hautes-alpes.fr/ark:/23599/vtacccc4d9180e32aad/daogrp/0
+0 @S141@ SOUR
+1 TITL 1950 census, district 43-25, images 30 and 32: Bailey and Wright Avenues, read on 26 December 2026
+1 NOTE Online or record find
+1 NOTE https://1950census.archives.gov/search/?county=Santa%20Clara&ed=43-25&name=Oku&page=1&state=CA
+0 @S142@ SOUR
+1 TITL US Geological Survey maps: Palo Alto, 1943; Mountain View, 1953 and 1961. Free at topoView
+1 NOTE Online or record find
+1 NOTE https://ngmdb.usgs.gov/topoview/
+0 @S143@ SOUR
+1 TITL War Relocation Authority photographs of the Oku family, July 1945, Bancroft Library: K-122, K-124. Public domain
+1 NOTE Online or record find
+1 NOTE https://calisphere.org/item/ark:/13030/ft3d5nb1cw/
+0 @S144@ SOUR
+1 TITL War Relocation Authority photograph H-617, Iwata’s Nursery, 18 January 1945, Bancroft Library. Public domain
+1 NOTE Online or record find
+1 NOTE https://calisphere.org/item/ark:/13030/ft629006s5/
+0 @S145@ SOUR
+1 TITL “New IFES. Mt. View”, 1940 to 1950, History San José
+1 NOTE Online or record find
+1 NOTE https://calisphere.org/item/ca997acb67bf827f018c3d2e5909a853/
+0 @S146@ SOUR
+1 TITL Property listing for 982 Wright Avenue, built 1984
+1 NOTE Online or record find
+1 NOTE https://www.mlslistings.com/property/ml81889764/982-wright-ave-2-mountain-view-ca-94043
+0 @S147@ SOUR
+1 TITL Mountain View Union High School, Mountain View Public Library: main entrance, about 1925. A photo of about 1948 is at History San José
+1 NOTE Online or record find
+1 NOTE https://archive.org/details/cmv_000864
+0 @S148@ SOUR
+1 TITL Then and Now: Mountain View Union High School, Patch
+1 NOTE Online or record find
+1 NOTE https://patch.com/california/mountainview/then-now-mountain-view-union-high-school
+0 @S149@ SOUR
+1 TITL Register of marriage certificates, San Francisco, 1911, page 136, certificate 2800: Paul Marenco, 1509 Mason, 29, born Italy; Josephine Bernis, 36 Salmon Place, 24, born France, formerly Josephine Court. Read on 26 December 2026, with the full license page at N51
+1 NOTE Online or record find
+1 NOTE https://www.familysearch.org/ark:/61903/3:1:33SQ-G5N3-C6D?view=index
+0 @S150@ SOUR
+1 TITL California Birth Index, Bernis, a boy, 7 January 1906, San Francisco, mother’s maiden name Court
+1 NOTE Online or record find
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:V25M-X8G
+0 @S151@ SOUR
+1 TITL Birth register, Eygliers, 1887, entry 1, Hautes-Alpes archives, 2 E 56/10/3, image 24, read on 26 December 2026
+1 NOTE Online or record find
+1 NOTE https://archives.hautes-alpes.fr/ark:/23599/vta5209e0252c9f88d7/daogrp/0/layout:linear#id:1294655533
+0 @S152@ SOUR
+1 TITL Court girls born in Hautes-Alpes in 1886 and 1887 and the 1896 census of the whole department, FamilySearch indexes
+1 NOTE Online or record find
+1 NOTE https://www.familysearch.org/en/search/record/results?q.surname=Court&q.surname.exact=on&q.sex=Female&q.birthLikePlace=Hautes-Alpes%2C%20France&q.birthLikeDate.from=1886&q.birthLikeDate.to=1887&q.birthLikeDate.exact=on&count=100
+0 @S153@ SOUR
+1 TITL Eygliers and Saint-Martin-de-Queyrières births, marriages and deaths of the Court and Mathieu families, 1859 to 1891, FamilySearch index, Hautes-Alpes Parish and Civil Registration, 1583–1931. Index only; the pages have not been read
+1 NOTE Online or record find
+0 @S154@ SOUR
+1 TITL Index to San Francisco marriage certificates, 1905–1906, men, page 20: John Bernis and Josephine Court, 14 June 1905, page 224 of the lost certificate book; also in the women’s index, page 38. Read on 26 December 2026
+1 NOTE Online or record find
+1 NOTE https://www.familysearch.org/ark:/61903/3:1:33S7-956J-QGW?view=index
+0 @S155@ SOUR
+1 TITL Passenger list of La Bourgogne, Le Havre to New York, 8 September 1892, passengers 596 and 597. Read on 26 December 2026
+1 NOTE Online or record find
+1 NOTE https://www.familysearch.org/ark:/61903/3:1:33S7-81D7-DYB?view=index
+0 @S156@ SOUR
+1 TITL War Relocation Authority photograph K-123, Mr. and Mrs. Unosuke Oku and grandson, 12 July 1945, Bancroft Library. See also K-121
+1 NOTE Online or record find
+1 NOTE https://oac.cdlib.org/ark:/13030/ft000002wt/?brand=oac4
+0 @S157@ SOUR
+1 TITL Mountain View Japantown, AsAmNews, 22 September 2024; and Margaret Nakamura Cooper’s talk, Santa Maria Times
+1 NOTE Online or record find
+1 NOTE https://asamnews.com/2024/09/22/lost-kinjo-santa-clara-valley-valley-of-the-heart/
+0 @S158@ SOUR
+1 TITL San Pablo Arena, San Pablo Historical Society, quoting José Avila on bullfighting in California
+1 NOTE Online or record find
+1 NOTE https://sites.google.com/sanpablohistoricalsociety.com/museums/san-pablo-history/san-pablo-arena
+0 @S159@ SOUR
+1 TITL Historic Aerials, 432 Stierlin Road: 1948, 1956, 1960, 1963, 1968 and 1980, viewed on 26 December 2026. A free 1939 aerial is at UC Santa Barbara, not checked yet
+1 NOTE Online or record find
+1 NOTE https://www.historicaerials.com/viewer
+0 @S160@ SOUR
+1 TITL US Geological Survey aerial photograph SFB 9-87, 25 June 1974, in color. Public domain; the full scan needs a free sign-in. Not checked closely yet
+1 NOTE Online or record find
+1 NOTE https://earthexplorer.usgs.gov/scene/metadata/full/5e83d8e4870f4473/AR1SFB000090087/
+0 @S161@ SOUR
+1 TITL Larry Mathias obituary, 1922 to 2015, Mercury News
+1 NOTE Online or record find
+1 NOTE https://www.legacy.com/us/obituaries/mercurynews/name/larry-mathias-obituary?id=17136816
+0 @S162@ SOUR
+1 TITL Louis Joseph Mathias, Ancestry records summary, naming parents Manuel J. Mathias and Mary Azevedo (read as a search extract)
+1 NOTE Online or record find
+1 NOTE https://www.ancestry.com/genealogy/records/results?firstName=louis&lastName=mathias
+0 @S163@ SOUR
+1 TITL Albert Marenco obituary, April 2006, San Jose Mercury News
+1 NOTE Online or record find
+1 NOTE https://www.legacy.com/us/obituaries/legacyremembers/albert-marenco-obituary?id=25869183
+0 @S164@ SOUR
+1 TITL Raymond Stanley Mathias, draft registration index, 1944, contact Manuel Mathias
+1 NOTE Online or record find
+1 NOTE https://www.fold3.com/document/632156128/mathias-raymond-stanley-page-2-us-wwii-draft-registration-cards-1940
+0 TRLR

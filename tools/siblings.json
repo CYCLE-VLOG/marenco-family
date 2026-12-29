@@ -1,0 +1,154 @@
+{
+  "_source": "From Handoff/HANDOFF-siblings.md and Handoff/siblings-new.json (28 December 2026), which update the 26 December 2026 handoff package. Portraits are cropped from the local photo album (~/MarencoFamilyResearch/photos/gallery.html) and kept in landing/assets/siblings/.",
+  "_note": "Siblings of the central couple only (jm = John Michael 'Jack' Marenco; isabel = Isabel Mathias Marenco). They are shown in expandable panels and are NOT tree/person records: the handoff says not to give Isabel's brothers tree or people pages, and not to add spouses or children. John confirmed 28 Dec 2026 that Jack has exactly five siblings (no sixth brother) and that James was called “Butchy”; otherwise the 5 / 7 roster is correct. Loraine, Norma and James are still first names only — no dates, surnames, or living/dead statements — pending John's confirmation. Certainty labels and source codes are carried through unchanged. Portrait identification rests on family file labels and Picasa face tags (except Mary Louise, whose portrait comes from the handoff's captioned site-images/mary-louise.jpg).",
+  "jm": {
+    "label": "Jack’s brothers and sisters",
+    "certainty": "Probable",
+    "siblings": [
+      {
+        "key": "john-elder",
+        "name": "John Marenco (the elder)",
+        "years": "1926 – died young",
+        "relation": "brother",
+        "certainty": "Probable",
+        "sources": "N73, S13, family",
+        "photo": "",
+        "photo_note": "No portrait identified in the photo album.",
+        "note": "Born 21 June 1926, Santa Clara County — his father's nineteenth birthday. Died young; buried at Alta Mesa, the family says. The state death index lists an infant John Marenco who died in 1927, possibly him (Possible, N56). The younger John, born in 1927, was given the lost brother's name."
+      },
+      {
+        "key": "albert",
+        "name": "Albert Marenco",
+        "years": "1933–2006",
+        "relation": "brother",
+        "certainty": "Probable",
+        "sources": "N107, S20, F8",
+        "photo": "assets/siblings/albert.jpg",
+        "photo_note": "",
+        "note": "Probably the new grandson of Michel’s letter of 11 October 1933, and the baby who ate his tapioca from a spoon. An Army veteran who worked 32 years at Roma Bakery. Died 11 April 2006, aged 72.",
+        "photo_source": "Restored: Marenco Family/files/332-restored.jpg (Family pic - Albert Marenco Fort Ord, CA.jpg)"
+      },
+      {
+        "key": "loraine",
+        "name": "Loraine",
+        "years": "",
+        "relation": "sister",
+        "certainty": "Probable",
+        "sources": "",
+        "photo": "",
+        "photo_note": "",
+        "note": "",
+        "living": true
+      },
+      {
+        "key": "norma",
+        "name": "Norma",
+        "years": "",
+        "relation": "sister",
+        "certainty": "Probable",
+        "sources": "",
+        "photo": "assets/siblings/norma.jpg",
+        "photo_note": "",
+        "note": "",
+        "living": true
+      },
+      {
+        "key": "james",
+        "name": "James",
+        "years": "",
+        "relation": "brother",
+        "certainty": "Probable",
+        "sources": "",
+        "photo": "assets/siblings/james.jpg",
+        "photo_note": "",
+        "note": "",
+        "living": true
+      }
+    ]
+  },
+  "isabel": {
+    "label": "Isabel’s brothers and sisters",
+    "certainty": "Probable",
+    "siblings": [
+      {
+        "key": "mary-louise",
+        "name": "Mary Louise Faustino Macedo",
+        "years": "1917–2010",
+        "relation": "half-sister",
+        "certainty": "Confirmed",
+        "sources": "N2, F10",
+        "photo": "assets/siblings/mary-louise.jpg",
+        "photo_source": "Handoff site-images/mary-louise.jpg (captioned 'Mary Louise Macedo')",
+        "note": "Born 11 December 1917, Half Moon Bay; died 7 March 2010. A dairy farmer in Turlock, known for her gourds; married Manuel “Curly” Macedo on 21 March 1940."
+      },
+      {
+        "key": "lena",
+        "name": "Lena Mae Faustino Green",
+        "years": "1919–2002",
+        "relation": "half-sister",
+        "certainty": "Probable",
+        "sources": "N45, F10",
+        "photo": "assets/siblings/lena.jpg",
+        "photo_source": "Album: library/marenco-family/Aunt leena.jpg",
+        "note": "Daughter of Joseph Faustino; died 2002."
+      },
+      {
+        "key": "larry",
+        "name": "Larry Mathias",
+        "years": "1922–2015",
+        "relation": "brother",
+        "certainty": "Probable",
+        "sources": "N105, S22, S23, S7",
+        "photo": "assets/siblings/larry.jpg",
+        "photo_note": "",
+        "note": "Born Lawrence Mathias, 18 November 1922; died 12 January 2015, Mountain View, aged 92. He served in Europe in the Second World War and received two Purple Hearts, then worked 37 years for the city’s water department. Buried at Gate of Heaven, Los Altos.",
+        "photo_source": "Restored: Marenco Archive/files/0300-restored.jpg (Family pic - Lawrence Mathias.jpg)"
+      },
+      {
+        "key": "eddie",
+        "name": "Edward “Eddie” Mathias",
+        "years": "1924–1978",
+        "relation": "brother",
+        "certainty": "Probable",
+        "sources": "N41, N47, S22, S7, F10",
+        "photo": "assets/siblings/eddie.jpg",
+        "photo_source": "Album: library/marenco-family/Family pic - Manuel J., Mary and Edward Mathias.jpg (Nov 1961; Eddie at right)",
+        "note": "Born 24 July 1924, Half Moon Bay; died 6 September 1978, Redwood City. US Navy. Buried at Santa Clara Mission Cemetery, with his grandfather Manuel."
+      },
+      {
+        "key": "ray",
+        "name": "Ray Mathias",
+        "years": "1926 – by 2012",
+        "relation": "brother",
+        "certainty": "Probable",
+        "sources": "N108, S22, S23, S19, S7",
+        "photo": "assets/siblings/ray.jpg",
+        "photo_note": "",
+        "note": "Born Raymond Stanley Mathias, 13 October 1926, Hughson. At home on Wright Avenue in the 1950 census. He had died by July 2012; the date is not found yet.",
+        "photo_source": "Restored: Marenco Family/files/278-restored.jpg (Family pic - Raymond Mathias.jpg)"
+      },
+      {
+        "key": "david",
+        "name": "David Mathias",
+        "years": "1934–2012",
+        "relation": "brother",
+        "certainty": "Probable",
+        "sources": "S7, S22, F10",
+        "photo": "assets/siblings/david.jpg",
+        "photo_source": "Album: library/marenco-family/Family pic - David Mathias.jpg",
+        "note": "Born David Azevedo Mathias, 23 August 1934, Hughson; died 4 July 2012. His obituary, from Meridian, Idaho, names his brothers and sisters."
+      },
+      {
+        "key": "louie",
+        "name": "Louis “Louie” Mathias",
+        "years": "1937–2006",
+        "relation": "brother",
+        "certainty": "Probable",
+        "sources": "N106, S22, S7, F10",
+        "photo": "assets/siblings/louie.jpg",
+        "photo_source": "Album: library/marenco-family/Louie mathias.jpg",
+        "note": "Born Louis Joseph Mathias, 6 May 1937, Hughson; died 5 February 2006, Palo Alto. The youngest of the family."
+      }
+    ]
+  }
+}

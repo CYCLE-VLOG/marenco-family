@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<title>The Marenco &amp; Mathias Family — Wallchart</title>
+<script src="explorer-data.js"></script>
+<style>
+:root{color-scheme:only light}
+@page{size:420mm 165mm;margin:10mm}
+*{box-sizing:border-box}
+body{margin:0;padding:6px 10px;background:#fff;color:#1e1b18;font-family:Georgia,'Times New Roman',serif}
+h1{font-size:34px;margin:0 0 2px;letter-spacing:-.01em}
+.sub{font-size:12px;color:#6f6759;margin:0 0 10px;font-family:Helvetica,Arial,sans-serif}
+.legend{display:flex;gap:18px;font-family:Helvetica,Arial,sans-serif;font-size:10.5px;color:#4e4840;margin-bottom:8px}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}
+svg{width:100%;height:auto;display:block}
+.note{font-family:Helvetica,Arial,sans-serif;font-size:9.5px;color:#6f6759;margin-top:8px;line-height:1.5}
+.tree-node text{font-family:Helvetica,Arial,sans-serif}
+</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/archive-nav.css?v=3">
+</head>
+<body>
+<header class="archive-head">
+  <a href="index.html#tree">The Marenco &amp; Mathias Family<small>← Back to family tree</small></a>
+  <nav id="tabs" data-root="" aria-label="Family archive"></nav>
+  <script src="assets/archive-nav.js?v=9"></script>
+</header>
+<h1>The Marenco &amp; Mathias Family</h1>
+<p class="sub" id="sub"></p>
+<div class="legend">
+  <span><i style="background:#3d546b"></i>Marenco / Bernis</span>
+  <span><i style="background:#8a5a34"></i>Casaucau / Hourcade</span>
+  <span><i style="background:#4a6b3a"></i>Mathias / Serpa</span>
+  <span><i style="background:#6d3d5c"></i>Azevedo / Bettencourt</span>
+  <span style="margin-left:18px"><svg width="28" height="10" aria-hidden="true"><line x1="0" y1="5" x2="28" y2="5" stroke="#b9ad99" stroke-width="1.4"/></svg> Confirmed link</span>
+  <span><svg width="28" height="10" aria-hidden="true"><line x1="0" y1="5" x2="28" y2="5" stroke="#b9ad99" stroke-width="1.4" stroke-dasharray="5 4"/></svg> Probable</span>
+  <span><svg width="28" height="10" aria-hidden="true"><line x1="0" y1="5" x2="28" y2="5" stroke="#b9ad99" stroke-width="1.4" stroke-dasharray="1.5 3.5"/></svg> Possible</span>
+</div>
+<div id="chart"></div>
+<p class="note" id="note"></p>
+<script>
+const D=window.EXPLORER_DATA, P=D.persons;
+const COL={marenco:'#3d546b',cazenave:'#8a5a34',mathias:'#4a6b3a',azevedo:'#6d3d5c',center:'#1e1b18'};
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function rows(){const r=[[D.meta.center_person_id,D.meta.center_spouse_id]];
+  for(let g=0;g<3;g++){const n=[];r[g].forEach(id=>{const p=P[id];n.push(p&&p.father_id?p.father_id:null,p&&p.mother_id?p.mother_id:null);});r.push(n);}return r;}
+const R=rows(), W=1900, PAD=12, GAP=82;
+const FS=[12.5,11.5,11,10], BW=[220,182,150,112];
+function certOf(pid){const p=P[pid]||{};return (p.parent_link_certainty||p.link_certainty||'').trim();}
+function wrap(name,fs,bw){const mc=Math.floor((bw-22)/(fs*0.54));if(name.length<=mc)return [name];
+  const w=name.split(' ');let a='',b='';w.forEach(t=>{if((a+' '+t).trim().length<=mc&&!b)a=(a+' '+t).trim();else b=(b+' '+t).trim();});
+  if(b.length>mc+2)b=b.slice(0,mc+1)+'…';return [a,b];}
+// pre-wrap every name and size each row from its tallest node (1 or 2 name lines)
+const LABELS=R.map((row,r)=>row.map(pid=>pid&&P[pid]?wrap(P[pid].name,FS[r],BW[r]):[]));
+const BHs=R.map((row,r)=>PAD+Math.max(1,...LABELS[r].map(l=>l.length))*(FS[r]+2)+18);
+const ROW_Y=[];let yy=10;R.forEach((row,r)=>{ROW_Y.push(yy);yy+=BHs[r]+GAP;});
+const H=yy-GAP+14;
+let s=`<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">`;
+for(let r=0;r<R.length-1;r++){const n=R[r].length,nn=R[r+1].length,yb=ROW_Y[r]+BHs[r],yt=ROW_Y[r+1],ym=(yb+yt)/2;
+  for(let j=0;j<nn;j++){const pid=R[r+1][j];if(!pid||!P[pid])continue;const ci=Math.floor(j/2);
+    const cert=certOf(pid), dash=cert==='Probable'?' stroke-dasharray="5 4"':cert==='Possible'?' stroke-dasharray="1.5 3.5"':'';
+    s+=`<path d="M${(ci+.5)*W/n},${yb} V${ym} H${(j+.5)*W/nn} V${yt}" fill="none" stroke="#cfc6b6" stroke-width="1.2"${dash}/>`;}}
+R.forEach((row,r)=>{const n=row.length,bw=BW[r],bh=BHs[r],fs=FS[r];
+  row.forEach((pid,i)=>{const x=(i+.5)*W/n-bw/2,y=ROW_Y[r];
+    if(!pid||!P[pid]){s+=`<rect x="${x}" y="${y}" width="${bw}" height="${bh}" rx="6" fill="#faf8f3" stroke="#cbc3b5" stroke-dasharray="3 3"/><text x="${x+bw/2}" y="${y+bh/2+4}" text-anchor="middle" font-size="10" fill="#a49c8f">not recorded</text>`;return;}
+    const p=P[pid],col=COL[p.line]||'#888',nm=LABELS[r][i];
+    const ty1=y+PAD+fs, dateY=y+bh-7;
+    s+=`<g class="tree-node"><rect x="${x}" y="${y}" width="${bw}" height="${bh}" rx="6" fill="#fff" stroke="#dad3c6"/><rect x="${x}" y="${y}" width="4" height="${bh}" rx="2" fill="${col}"/>`;
+    nm.forEach((ln,k)=>{s+=`<text x="${x+12}" y="${ty1+k*(fs+2)}" font-size="${fs}" font-weight="600" fill="#1e1b18">${esc(ln)}</text>`;});
+    s+=`<text x="${x+12}" y="${dateY}" font-size="9.5" fill="#766e63">${esc(p.lifespan)}</text></g>`;
+  });
+});
+s+='</svg>';
+document.getElementById('chart').innerHTML=s;
+document.getElementById('sub').textContent='Ancestors of John Michael Marenco (1927–2004) and Isabel Mary Mathias (1928–2009) — four generations, '+R.flat().filter(id=>id&&P[id]).length+' people';
+document.getElementById('note').innerHTML='Generated '+D.meta.built_at+' from the Marenco family archive ('+D.meta.stats.claims+' claims, '+D.meta.stats.sources+' sources: '+D.meta.confidence.Confirmed+' Confirmed, '+D.meta.confidence.Probable+' Probable, '+D.meta.confidence.Possible+' Possible, '+D.meta.confidence.Guess+' Guess). Dashed boxes are ancestors not recorded; a dashed line is a Probable link and a dotted line a Possible one. Living people are not on this ancestor chart; the central couple\u2019s five children appear on the site by first name only. Paul Marenco (PER-0032), who adopted John Charles in 1918, is not an ancestor and is not drawn.';
+</script>
+</body>
+</html>
