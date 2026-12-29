@@ -73,9 +73,9 @@ FILMS = [
         "id": "marencos",
         "title": "The Story of the Marencos",
         "file": "The-Story-of-the-Marencos",
-        "duration": "8:12",
-        "blurb": "The story of the Marenco, Bernis, Casaucau and Hourcade lines: Buzy, in Béarn, in the Pyrenees, "
-                 "an Italian name on a French village, the crossing to California, San Francisco and Mayfield.",
+        "duration": "17:54",
+        "blurb": "The fuller story of the Marenco, Bernis, Casaucau, Hourcade and Lassallette lines: Buzy, in Béarn, "
+                 "in the Pyrenees, an Italian name on a French village, the crossing to California, San Francisco and Mountain View.",
         "lines": ("Marenco and Bernis", "Casaucau and Hourcade"),
         "branches": ["Marenco and Bernis", "Casaucau and Hourcade"],
     },
@@ -491,7 +491,7 @@ def build_home() -> str:
     </div>
     <div class="cards">
       <a class="card" href="story.html"><div class="kicker">Nine parts</div><h3>The story</h3><p>From Buzy in 1754 to Jack and Isabel, with pictures alongside.</p></a>
-      <a class="card" href="films.html"><div class="kicker">Two films</div><h3>The films</h3><p>The story told in two short narrated films, 8:12 and 6:06, with captions and credits.</p></a>
+      <a class="card" href="films.html"><div class="kicker">Two films</div><h3>The films</h3><p>The story told in two short narrated films, {FILMS[0]['duration']} and {FILMS[1]['duration']}, with captions and credits.</p></a>
       <a class="card" href="tree.html"><div class="kicker">Eight generations</div><h3>Family tree</h3><p>Click any person to open their page. Solid lines are Confirmed, dashed are not yet proved.</p></a>
       <a class="card" href="people.html"><div class="kicker">{len(PEOPLE)} people</div><h3>People</h3><p>One page for each person: their intro, facts, pictures, events and places.</p></a>
       <a class="card" href="timeline.html"><div class="kicker">{len(TIMELINE)} events</div><h3>Timeline</h3><p>Filter by family line, person or place. World events are set quieter.</p></a>
@@ -708,7 +708,9 @@ def build_films() -> str:
                 seen.add(c)
                 creds.append(c)
         cred_html = "".join(f"<li>{esc(c)}</li>" for c in creds)
-        transcript_path = HANDOFF / "videos" / f'{f["file"]}-transcript.txt'
+        transcript_path = LANDING / "videos" / f'{f["file"]}-transcript.txt'
+        if not transcript_path.exists():
+            transcript_path = HANDOFF / "videos" / f'{f["file"]}-transcript.txt'
         paras = []
         if transcript_path.exists():
             paras = [p.strip() for p in re.split(r"\n\s*\n", transcript_path.read_text()) if p.strip()]
@@ -745,7 +747,8 @@ def build_films() -> str:
 </section>
 """
     return shell("The films", body, "films.html",
-                 description="Two narrated family films: The Story of the Marencos (8:12) and The Story of the Mathiases (6:06), with captions, transcripts and picture credits.")
+                 description=f"Two narrated family films: {FILMS[0]['title']} ({FILMS[0]['duration']}) and "
+                             f"{FILMS[1]['title']} ({FILMS[1]['duration']}), with captions, transcripts and picture credits.")
 
 
 def build_tree() -> str:
@@ -1731,7 +1734,7 @@ def copy_images():
             if not f.is_file() or f.name.startswith("."):
                 continue
             t = dst / f.name
-            if not t.exists() or t.stat().st_size != f.stat().st_size or t.stat().st_mtime < f.stat().st_mtime:
+            if not t.exists():
                 shutil.copy2(f, t)
     # 26 Dec tree-portrait set (Handoff/marenco-tree-portraits.zip, 480x480 round
     # crops, files of the same name) is copied after the package's photos/portraits
