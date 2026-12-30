@@ -83,9 +83,9 @@ FILMS = [
         "id": "mathiases",
         "title": "The Story of the Mathiases",
         "file": "The-Story-of-the-Mathiases",
-        "duration": "6:06",
-        "blurb": "The story of the Mathias, Serpa and Azevedo lines: Pico and Faial in the Azores, the whaling years, "
-                 "Half Moon Bay, Turlock and the Portuguese halls of the Santa Clara Valley.",
+        "duration": "15:40",
+        "blurb": "The story of the Mathias, Serpa and Azevedo lines, told through Isabel Mathias's 1940s autograph book: "
+                 "Pico and Faial in the Azores, the whaling years, Half Moon Bay, Turlock and the Portuguese halls of the Santa Clara Valley.",
         "lines": ("Mathias and Serpa", "Azevedo and Bettencourt"),
         "branches": ["Mathias and Serpa", "Azevedo and Bettencourt"],
     },
