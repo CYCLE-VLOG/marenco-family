@@ -73,7 +73,7 @@ FILMS = [
         "id": "marencos",
         "title": "The Story of the Marencos",
         "file": "The-Story-of-the-Marencos",
-        "duration": "18:35",
+        "duration": "16:23",
         "blurb": "The fuller story of the Marenco, Bernis, Casaucau, Hourcade and Lassallette lines: Buzy, in Béarn, "
                  "in the Pyrenees, an Italian name on a French village, the crossing to California, San Francisco and Mountain View.",
         "lines": ("Marenco and Bernis", "Casaucau and Hourcade"),
@@ -83,7 +83,7 @@ FILMS = [
         "id": "mathiases",
         "title": "The Story of the Mathiases",
         "file": "The-Story-of-the-Mathiases",
-        "duration": "15:40",
+        "duration": "16:30",
         "blurb": "The story of the Mathias, Serpa and Azevedo lines, told through Isabel Mathias's 1940s autograph book: "
                  "Pico and Faial in the Azores, the whaling years, Half Moon Bay, Turlock and the Portuguese halls of the Santa Clara Valley.",
         "lines": ("Mathias and Serpa", "Azevedo and Bettencourt"),
